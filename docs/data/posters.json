@@ -79,32 +79,32 @@
       }
     },
     {
-      "id": "le-canard-sauvage-8c2446",
+      "id": "le-canard-sauvage-d0a25d",
       "metadata": {
         "title": "Le Canard Sauvage"
       },
-      "source_sha256": "8c244632ab98ede82fecabfbcf11231d7b45833f2bc176a894f04b73977ee4be",
+      "source_sha256": "d0a25db33f3d43b0a102267d6de69ccd63057ae5574dd18abd675649e310653b",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/le-canard-sauvage-8c2446.jpg",
+          "src": "./posters/thumbnail/le-canard-sauvage-d0a25d.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 46901,
-          "sha256": "e377b148f7d08defe274f6a417a20c07953152ce6da49477b9160151b8abf277"
+          "bytes": 56504,
+          "sha256": "b35f7b225d699fa7db3e32f1001cfd154a492eff95e1613859cd1f4d2160b5c7"
         },
         "texture": {
-          "src": "./posters/texture/le-canard-sauvage-8c2446.jpg",
+          "src": "./posters/texture/le-canard-sauvage-d0a25d.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 789956,
-          "sha256": "54d147e2e1c5a831b850d5b88d7be7e45afe2523502d2059d572302ea6999f7f"
+          "bytes": 428341,
+          "sha256": "4069d51d270ce32312a83e073b50324a3e73ba6f86a2954fdff35e74cbab601a"
         },
         "detail": {
-          "src": "./posters/detail/le-canard-sauvage-8c2446.jpg",
-          "width": 2896,
+          "src": "./posters/detail/le-canard-sauvage-d0a25d.jpg",
+          "width": 2897,
           "height": 4096,
-          "bytes": 2413265,
-          "sha256": "dddd72dde31dc15f95ad8c0d16ccd8a5a6a457e8e467d4038f2899540cec750f"
+          "bytes": 1175764,
+          "sha256": "cc909dee94feb1ca754f4b5df2db308f2d2234a5c726e38721954e9e15371e4e"
         }
       }
     },
@@ -235,34 +235,34 @@
       }
     },
     {
-      "id": "dom-juan-moliere-53be35",
+      "id": "dom-juan-moliere-b101c7",
       "metadata": {
         "title": "Dom Juan",
         "author": "Molière",
         "premiere_year": 1665
       },
-      "source_sha256": "53be351a9626cf96554690d880ba1969e712ee736c25501f5cd0218ee4740a2d",
+      "source_sha256": "b101c7bd9e3cda8f797d679a6bdd52548229d315576e032eaee4d67050dd4121",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/dom-juan-moliere-53be35.jpg",
+          "src": "./posters/thumbnail/dom-juan-moliere-b101c7.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 53450,
-          "sha256": "bd2f239c1cfb1657169386843506503af3ff0dea785ab439d520bd088bea770d"
+          "bytes": 55263,
+          "sha256": "1c5c741aa56cfe3cd673b3d72a6d98465fe4d12f4b302bafc38185dc113d308d"
         },
         "texture": {
-          "src": "./posters/texture/dom-juan-moliere-53be35.jpg",
-          "width": 1447,
+          "src": "./posters/texture/dom-juan-moliere-b101c7.jpg",
+          "width": 1448,
           "height": 2048,
-          "bytes": 427773,
-          "sha256": "26c06aaa15c7810e7c7ab413de4ed80b79ff4a15485f01064c1db67b0b839f5d"
+          "bytes": 552500,
+          "sha256": "ece387564d25e660efe478a38610ed20eef5dea9a21d7a94008abe1a360c1902"
         },
         "detail": {
-          "src": "./posters/detail/dom-juan-moliere-53be35.jpg",
-          "width": 2895,
+          "src": "./posters/detail/dom-juan-moliere-b101c7.jpg",
+          "width": 2896,
           "height": 4096,
-          "bytes": 1082709,
-          "sha256": "c4d9d3b668ea303fb2c343836536ad5bc8b0b2a07ead756f1a4fb1ae39c9bd84"
+          "bytes": 1470635,
+          "sha256": "ab73ed099a622ddd4967a4ea5916051e41287f9e74da1f06537128c8ad37d147"
         }
       }
     },
@@ -331,125 +331,125 @@
       }
     },
     {
-      "id": "antigone-jean-anouilh-be4e1c",
+      "id": "antigone-jean-anouilh-5dc1b5",
       "metadata": {
         "title": "Antigone",
         "author": "Jean Anouilh",
         "premiere_year": 1944
       },
-      "source_sha256": "be4e1cdaa0212abcbb759aa049617eb369dfb94a79cdc3e3d585cde69be9d489",
+      "source_sha256": "5dc1b57c40c3382e1b0f049daedf3585c96000405b3458161d8672cb688a7126",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/antigone-jean-anouilh-be4e1c.jpg",
+          "src": "./posters/thumbnail/antigone-jean-anouilh-5dc1b5.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 35380,
-          "sha256": "146420824fd1affbc97eb04fa84366b3baf066c62562bd523ba45484e15ab53d"
+          "bytes": 35945,
+          "sha256": "eb1094714100bc03581b25f881596a9848d2cf0a8ceaf0260016ebf63703f197"
         },
         "texture": {
-          "src": "./posters/texture/antigone-jean-anouilh-be4e1c.jpg",
+          "src": "./posters/texture/antigone-jean-anouilh-5dc1b5.jpg",
           "width": 1414,
           "height": 2000,
-          "bytes": 293458,
-          "sha256": "2b54b8faf2ccbc50ab15ff7213f9bfa2736607614b9b26d8235ceae4e07083f5"
+          "bytes": 444705,
+          "sha256": "d2d4bc6563972f18793045ca7daafc5c0ad3a0c900066a9c6e7b6c8faf432290"
         },
         "detail": {
-          "src": "./posters/detail/antigone-jean-anouilh-be4e1c.jpg",
+          "src": "./posters/detail/antigone-jean-anouilh-5dc1b5.jpg",
           "width": 1414,
           "height": 2000,
-          "bytes": 293458,
-          "sha256": "2b54b8faf2ccbc50ab15ff7213f9bfa2736607614b9b26d8235ceae4e07083f5"
+          "bytes": 444705,
+          "sha256": "d2d4bc6563972f18793045ca7daafc5c0ad3a0c900066a9c6e7b6c8faf432290"
         }
       }
     },
     {
-      "id": "l-orfevrerie-emma-mihalyi-715659",
+      "id": "l-orfevrerie-emma-mihalyi-316c54",
       "metadata": {
         "title": "L'Orfèvrerie",
         "author": "Emma Mihalyi"
       },
-      "source_sha256": "715659aad90c0e9050009bddf3a3ab1adb7214c5a6655dd9bd66a48b8ed20803",
+      "source_sha256": "316c54f5c921eff7f22253515a8e59d72fd987e51d321d775857e46bc1de1f0f",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/l-orfevrerie-emma-mihalyi-715659.jpg",
+          "src": "./posters/thumbnail/l-orfevrerie-emma-mihalyi-316c54.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 28862,
-          "sha256": "1da8df71d79c71948653f6b29804b91a7bcf08e6861dd77cf4afc24a531dc852"
+          "bytes": 30639,
+          "sha256": "521be88c02365fd72bdeb5683460e16b8effd910a0e3b67e893f0d9f310876ce"
         },
         "texture": {
-          "src": "./posters/texture/l-orfevrerie-emma-mihalyi-715659.jpg",
+          "src": "./posters/texture/l-orfevrerie-emma-mihalyi-316c54.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 254985,
-          "sha256": "f5d3801a4675d376b6225fee9613a139575d95aa399abb548d8ed494a0323188"
+          "bytes": 267172,
+          "sha256": "096c4d7645d4c8c08b26f1305d05fb86f8ccd8218b1fd8110ec0905d235efca6"
         },
         "detail": {
-          "src": "./posters/detail/l-orfevrerie-emma-mihalyi-715659.jpg",
+          "src": "./posters/detail/l-orfevrerie-emma-mihalyi-316c54.jpg",
           "width": 2897,
           "height": 4096,
-          "bytes": 705571,
-          "sha256": "e9b4aa228a784e423580a668c82693d35dd0374a6ee889282ad4437f32679c2c"
+          "bytes": 737370,
+          "sha256": "219c8a0b50b32b830c6fcbb33b6bd4988b3b0477be3e569654218ccc1a7cc6f6"
         }
       }
     },
     {
-      "id": "les-raisins-de-la-colere-0a3f72",
+      "id": "les-raisins-de-la-colere-3291c7",
       "metadata": {
         "title": "Les raisins de la colère"
       },
-      "source_sha256": "0a3f72be891793267796aac3ac46c1557911c1437843303a4cc3199f1ddcf17d",
+      "source_sha256": "3291c71676b80ae0154608ce7b1342502640388c1be9c873dd2898131d15229b",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/les-raisins-de-la-colere-0a3f72.jpg",
+          "src": "./posters/thumbnail/les-raisins-de-la-colere-3291c7.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 54888,
-          "sha256": "e30796012b0d156b28e5a711385a3eb361c78fbd5a4e6532cf5fc1121e57e667"
+          "bytes": 54711,
+          "sha256": "1e2b0ad2a091f525d026911d47d905209c7b97e9b0a321ff3dbb2572e393ae50"
         },
         "texture": {
-          "src": "./posters/texture/les-raisins-de-la-colere-0a3f72.jpg",
+          "src": "./posters/texture/les-raisins-de-la-colere-3291c7.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 453973,
-          "sha256": "99b844f2c816e4cba733b16c29c6556092b145dd6f97a9c64c410333eb667359"
+          "bytes": 467084,
+          "sha256": "e70c50ad4108db80a1d7c256fbedfdcf1d35de641488d207bcbcc21f895dbae4"
         },
         "detail": {
-          "src": "./posters/detail/les-raisins-de-la-colere-0a3f72.jpg",
+          "src": "./posters/detail/les-raisins-de-la-colere-3291c7.jpg",
           "width": 2481,
           "height": 3508,
-          "bytes": 1068816,
-          "sha256": "d4280c7580d4364ebd8f633f0b4b959b144f6e0804698f028427cd14a82187fc"
+          "bytes": 1160970,
+          "sha256": "32f350118188cbe003623915a59149ed9a4c82fb035550bbb2ae03b8f8658d8c"
         }
       }
     },
     {
-      "id": "scenes-from-a-marriage-fbc08b",
+      "id": "scenes-from-a-marriage-caf680",
       "metadata": {
         "title": "Scenes from a marriage"
       },
-      "source_sha256": "fbc08b22d60d51bf34803a7a3c51ec158559101025bbdc3eeaac432268d1b644",
+      "source_sha256": "caf680400e4188840ccc56ade9d38e7d3dbf9efc87f192ab48f42a2dcd54f00b",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/scenes-from-a-marriage-fbc08b.jpg",
+          "src": "./posters/thumbnail/scenes-from-a-marriage-caf680.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 81135,
-          "sha256": "77323f3958d77af07745f2cc4bb3097844c4e616312fb049bdc3a0a436a165b8"
+          "bytes": 85828,
+          "sha256": "1fe70892643c84fa9ab14c4c2fe7ec1d43e6c5e53d1ed7be6434066e0a9d5f36"
         },
         "texture": {
-          "src": "./posters/texture/scenes-from-a-marriage-fbc08b.jpg",
+          "src": "./posters/texture/scenes-from-a-marriage-caf680.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 885748,
-          "sha256": "c94efb82eb1d8e393756d28f88d527e1ea0d3b1ff08e49bc6e04f691890092d6"
+          "bytes": 909394,
+          "sha256": "f8c3adeaea18095abeb1b40fd5d6794199c03090b9c70b6a95cbdbe5dc03e728"
         },
         "detail": {
-          "src": "./posters/detail/scenes-from-a-marriage-fbc08b.jpg",
-          "width": 2896,
+          "src": "./posters/detail/scenes-from-a-marriage-caf680.jpg",
+          "width": 2897,
           "height": 4096,
-          "bytes": 3196482,
-          "sha256": "1ef600322111c4f58297851223798d944d6fcfd620fe9d35d0297ef230dd6d70"
+          "bytes": 3046136,
+          "sha256": "5ce1d135b96455127bee63282f4b84598e8955dd857f67be60a277d2f7891461"
         }
       }
     },
@@ -486,34 +486,34 @@
       }
     },
     {
-      "id": "incendies-wajdi-mouawad-23782d",
+      "id": "incendies-wajdi-mouawad-9ba647",
       "metadata": {
         "title": "Incendies",
         "author": "Wajdi Mouawad",
         "premiere_year": 2003
       },
-      "source_sha256": "23782d24eac596367b7e12bc8810cc2bec35eb55533be9defa73d559a348b862",
+      "source_sha256": "9ba647b2f7caa1582b2c80cbd19ad28314c9f3b5318f29daadefb3e526bdb1a4",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/incendies-wajdi-mouawad-23782d.jpg",
+          "src": "./posters/thumbnail/incendies-wajdi-mouawad-9ba647.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 43321,
-          "sha256": "da4ab31b7c1f36f3a2a132f618678247e7553502f92e3faa1220bdb646d099d4"
+          "bytes": 43270,
+          "sha256": "974c9e5777d07dead2b5959da4a484f50aa466317d235ea58f07c08f7d3ff35f"
         },
         "texture": {
-          "src": "./posters/texture/incendies-wajdi-mouawad-23782d.jpg",
+          "src": "./posters/texture/incendies-wajdi-mouawad-9ba647.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 265531,
-          "sha256": "30ebd6ade3ecded38790a7896c7b14b60189bd438d7d2889298982fa1601d823"
+          "bytes": 264310,
+          "sha256": "80663f50ef5913a4adc427a485c6ea3521c64de12ebe64d193e3afff77792d09"
         },
         "detail": {
-          "src": "./posters/detail/incendies-wajdi-mouawad-23782d.jpg",
-          "width": 2897,
+          "src": "./posters/detail/incendies-wajdi-mouawad-9ba647.jpg",
+          "width": 2896,
           "height": 4096,
-          "bytes": 626091,
-          "sha256": "4b427ecce246d676a959ff09702e0501c76ddb03d4f17eb577a3cd594e0f971d"
+          "bytes": 629702,
+          "sha256": "fa5e90ad6642fc1fd0f8a35a134566a47d6c2bc4a95c225d12da164da62e06ff"
         }
       }
     },
@@ -646,34 +646,34 @@
       }
     },
     {
-      "id": "huis-clos-jean-paul-sartre-91b684",
+      "id": "huis-clos-jean-paul-sartre-134baa",
       "metadata": {
         "title": "Huis clos",
         "author": "Jean-Paul Sartre",
         "premiere_year": 1944
       },
-      "source_sha256": "91b684a63356d6648553ea5c0b05a3c5a477a82cb1e6816b88093cf800cf565e",
+      "source_sha256": "134baa72458bbee171d979bb7d0efc5e87ab288d9620264f31ff1201d9ad9c33",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/huis-clos-jean-paul-sartre-91b684.jpg",
+          "src": "./posters/thumbnail/huis-clos-jean-paul-sartre-134baa.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 55685,
-          "sha256": "db430a49c8423632937d30f1d2ce5c4cddbd7ac65d54c39d660fe02eea75c105"
+          "bytes": 55943,
+          "sha256": "d85346a0ba15bc7f7e0b77afa3508201ab4d4c68227b810eda786c47aa288965"
         },
         "texture": {
-          "src": "./posters/texture/huis-clos-jean-paul-sartre-91b684.jpg",
+          "src": "./posters/texture/huis-clos-jean-paul-sartre-134baa.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 768006,
-          "sha256": "340eccbb5d01e22353f89ba22eac9fe991c1cd4450f567a195cf068ab479f26c"
+          "bytes": 766857,
+          "sha256": "19a1a968c4bbc2ea7de9bb0b4d1616e2f850e8ebf8d3d2d6676a84118a6fb43a"
         },
         "detail": {
-          "src": "./posters/detail/huis-clos-jean-paul-sartre-91b684.jpg",
+          "src": "./posters/detail/huis-clos-jean-paul-sartre-134baa.jpg",
           "width": 2897,
           "height": 4096,
-          "bytes": 2308298,
-          "sha256": "f94ae37396377f32e65c5e531df24fa70e870188a307515d7542326791908c18"
+          "bytes": 2301246,
+          "sha256": "602e367a9a58f094ba50b1640bbf63ce4624c3217fd73767ba262e67b6ca962e"
         }
       }
     },
@@ -710,34 +710,34 @@
       }
     },
     {
-      "id": "antigone-jean-anouilh-ca6bee",
+      "id": "antigone-jean-anouilh-b6e6be",
       "metadata": {
         "title": "Antigone",
         "author": "Jean Anouilh",
         "premiere_year": 1944
       },
-      "source_sha256": "ca6bee36902b0edba55ebf8a9d8ae7a562aea510bf94cd1c27dc2ee526c97a0b",
+      "source_sha256": "b6e6be07ab1064c82421f22e5f24294fa3a6f0fc93d06413a99257df3127cc96",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/antigone-jean-anouilh-ca6bee.jpg",
+          "src": "./posters/thumbnail/antigone-jean-anouilh-b6e6be.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 42063,
-          "sha256": "d6d4d31ef61438f294867ce1a880da31c279a60bc9c7c1d3f3a153d25c9a1bf5"
+          "bytes": 42016,
+          "sha256": "ac972994676e3784c54177b312bab7a55f6d41b3394bafa19dfb4cd4cafa107b"
         },
         "texture": {
-          "src": "./posters/texture/antigone-jean-anouilh-ca6bee.jpg",
+          "src": "./posters/texture/antigone-jean-anouilh-b6e6be.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 673742,
-          "sha256": "f51ff61170a05260a7ac381c72a84760668902544f0ce6a2db4a4ebea39ea120"
+          "bytes": 567992,
+          "sha256": "17f6bd841d7439c1af431a4734cad75262a3f2eaf74367e2d9942e51d5558b93"
         },
         "detail": {
-          "src": "./posters/detail/antigone-jean-anouilh-ca6bee.jpg",
-          "width": 2897,
+          "src": "./posters/detail/antigone-jean-anouilh-b6e6be.jpg",
+          "width": 2896,
           "height": 4096,
-          "bytes": 2163724,
-          "sha256": "8070a1859b8b8204a09b6cfd8097eb315cfee2188f755e637b178bfd540e87ed"
+          "bytes": 1519824,
+          "sha256": "f7482587754b090b2748586c5e045735cfa942f8dae4d0c891450a4128853de6"
         }
       }
     },
@@ -900,34 +900,34 @@
       }
     },
     {
-      "id": "incendies-wajdi-mouawad-d0c090",
+      "id": "incendies-wajdi-mouawad-be8180",
       "metadata": {
         "title": "Incendies",
         "author": "Wajdi Mouawad",
         "premiere_year": 2003
       },
-      "source_sha256": "d0c090a4ba14dcbe6dafdc97700b0d820bb89b799a86508aded94b6e656a05b3",
+      "source_sha256": "be8180176998520cebace8e7adedf063bbf3002b1181c8f4cd86658a825047ea",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/incendies-wajdi-mouawad-d0c090.jpg",
+          "src": "./posters/thumbnail/incendies-wajdi-mouawad-be8180.jpg",
           "width": 362,
           "height": 512,
-          "bytes": 48535,
-          "sha256": "fcdd96b964e4eb5b413a5a076eb0e810daee83ee0da2a1d65cd70dab19489292"
+          "bytes": 46351,
+          "sha256": "b080666cb39b6feb9a996e718c1b043cc024bf9b31aa9d75f75533795f14a00a"
         },
         "texture": {
-          "src": "./posters/texture/incendies-wajdi-mouawad-d0c090.jpg",
+          "src": "./posters/texture/incendies-wajdi-mouawad-be8180.jpg",
           "width": 1448,
           "height": 2048,
-          "bytes": 286783,
-          "sha256": "1c828194bc251172cb57d1e45210b0adb03b6a125937ee556c7ca4106d012a63"
+          "bytes": 255386,
+          "sha256": "a9903438a1a79ee488f5db844e5cab10376fd5ce9bf8a7b53e5ac7efafc98e55"
         },
         "detail": {
-          "src": "./posters/detail/incendies-wajdi-mouawad-d0c090.jpg",
+          "src": "./posters/detail/incendies-wajdi-mouawad-be8180.jpg",
           "width": 2897,
           "height": 4096,
-          "bytes": 672866,
-          "sha256": "4ed8f9f82070575533860c4110e7e78199f8b96144b26ea63884ec058a989a22"
+          "bytes": 586291,
+          "sha256": "8147a2d6309f24b15a5c1b430fec55ec7ceccce63e9c6a6dd3d54f3ddcf9a00d"
         }
       }
     }
