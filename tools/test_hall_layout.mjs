@@ -34,14 +34,15 @@ for (const ratio of [.707, 1, 1.5]) for (const count of [0, 1, 7, 16, 29, 40, 60
 const students = Array.from({ length: 29 }, (_, i) => ({ id: String(i), images: { texture: { width: 707, height: 1000 } } }));
 const current = createHangingLayout(students);
 assert.equal(current.filter(item => item.kind === 'suspended').length, 6);
-assert.equal(new Set(current.map(item => item.zone)).size, 16);
+assert.equal(new Set(current.map(item => item.zone)).size, 17);
 assert(new Set(current.map(item => item.position[1])).size > 3);
 assert.deepEqual(current, createHangingLayout(students), 'Composition stays stable');
-assert.equal(current.filter(item => item.kind === 'floor').length, 10);
+assert.equal(current.filter(item => item.kind === 'floor').length, 11);
 const obstacles = hangingObstacles(current);
 for (const box of obstacles) assert(box.minZ > 2.5 || box.maxZ < -2.5, 'Five metres of central circulation remain clear');
 assert.equal(current.filter(item => item.zone.startsWith('central-')).length, 5);
-assert.equal(current.filter(item => item.zone.startsWith('entry-wall-')).length, 4);
+assert.equal(current.filter(item => item.zone.startsWith('entry-wall-')).length, 5);
+assert(!current.some(item => item.zone === 'far-wall'), 'Both isolated contributions leave the corner');
 const tour = hangingTourOrder(current);
 assert.deepEqual([...tour].sort((a,b) => a-b), current.map((_,i) => i), 'Tour visits every contribution exactly once');
 const stops = tour.map(index => viewingPosition(current[index], 1.8));

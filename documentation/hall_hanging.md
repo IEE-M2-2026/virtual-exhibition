@@ -8,11 +8,11 @@ La halle a été relevée à partir des cinq GLB réellement chargés dans le na
 
 | Implantation | Affiches | Disposition |
 | --- | ---: | --- |
-| Sur socles | 10 | Cinq îlots de deux panneaux, à 45° par rapport aux axes de la halle |
-| Aux murs | 13 | Deux sous la mezzanine, cinq dans trois groupes sur le mur central, deux sur le pan plein du fond, quatre sur le mur de briques côté entrée |
+| Sur socles | 11 | Cinq îlots de deux panneaux et un panneau supplémentaire à 45° devant le mur central |
+| Aux murs | 12 | Deux sous la mezzanine, cinq dans trois groupes sur le mur central, cinq sur le mur de briques côté entrée dont une en hauteur |
 | Suspendues | 6 | Trois groupes de deux, en retrait des fenêtres, avec hauteurs et orientations variées |
 
-Le mur central est allégé de quatre affiches, transférées sur le mur de briques côté entrée. Les positions des dix panneaux au sol et des six suspensions sont conservées. Les nouveaux groupes s’insèrent dans le parcours de visite. La redistribution est plafonnée à quatre affiches, et tient compte de leur largeur pour conserver de l’espace sur le mur de briques lorsque le catalogue évolue.
+Le mur central reste allégé de quatre affiches, transférées sur le mur de briques côté entrée. Les deux contributions auparavant isolées sur le pan plein du fond rejoignent les zones proposées : une sur socle devant le mur central, l’autre en hauteur sur le mur de briques. Les 27 autres affiches conservent leurs emplacements.
 
 Toutes les contributions ont la même hauteur d’image (environ 1,84 m pour les 29 affiches actuelles), leurs proportions étant conservées. Les panneaux au sol sont verticaux. Le cadre se prolonge jusqu’au sol par un bloc plein de 15 cm de haut, de même largeur et de même épaisseur (8 cm). Cadre et socle constituent un seul volume continu, sans pieds ni semelle débordante. Les suspensions rejoignent le plafond par deux câbles dont la longueur est calculée par intersection avec la toiture.
 
@@ -32,7 +32,13 @@ Le grand mur central ne porte plus que cinq affiches, espacées en trois groupes
 
 ![Nouveaux groupes sur le mur de briques](img/hall-brick-wall-hanging.jpg)
 
-La redistribution conserve les identifiants des affiches et ne change ni les œuvres ni les positions des panneaux au sol et des suspensions. Le sélecteur et les boutons de visite suivent les groupes réels, tandis que les liens directs restent inchangés.
+Le pan du fond près de l’escalier est désormais libéré : « Rhinocéros » (orange) rejoint un socle à 45° devant le mur central, au centre `[−5.2, 1.322, −4.8]`. « 4.48 Psychose » (violet) complète le groupe côté entrée au centre `[19.78, 5.8, −1.4]`, au-dessus des autres affiches, entre la grille d’aération et le câble électrique. Leur hauteur d’image reste identique à celle des autres contributions.
+
+![Rhinocéros rejoint les panneaux au sol](img/hall-corner-floor.jpg)
+
+![4.48 Psychose complète le groupe du mur de briques](img/hall-entry-wall-upper.jpg)
+
+Ces deux déplacements conservent les identifiants et les dimensions des œuvres ; les 27 autres placements restent strictement identiques. Le sélecteur et les boutons de visite suivent les groupes réels, tandis que les liens directs restent inchangés. Le nouveau panneau au sol rejoint automatiquement la liste des onze volumes utilisés pour l’occlusion et les reflets.
 
 ## Parcours et lecture
 

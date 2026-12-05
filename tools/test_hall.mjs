@@ -100,11 +100,12 @@ try {
   const tour = await page.locator('#hall-select option').evaluateAll((options) =>
     options.filter((option) => option.value !== '').map((option) => Number(option.value)));
   assert.deepEqual([...tour].sort((a, b) => a - b), catalog.posters.map((_, index) => index));
-  assert.equal(new Set(stats.hanging.map(item => item.zone)).size, 16);
+  assert.equal(new Set(stats.hanging.map(item => item.zone)).size, 17);
   assert(stats.hanging.some(item => item.kind === 'suspended'));
   assert(stats.hanging.some(item => item.kind === 'wall'));
   assert.equal(stats.hanging.filter(item => item.zone.startsWith('central-')).length, 5);
-  assert.equal(stats.hanging.filter(item => item.zone.startsWith('entry-wall-')).length, 4);
+  assert.equal(stats.hanging.filter(item => item.zone.startsWith('entry-wall-')).length, 5);
+  assert(!stats.hanging.some(item => item.zone === 'far-wall'), 'Both isolated contributions leave the corner');
   assert(stats.hanging.filter(item => item.kind === 'floor').length >= Math.ceil(catalog.posters.length / 3));
   assert.equal(stats.floorPanelOccluders, stats.hanging.filter(item => item.kind === 'floor').length);
   assert(stats.entrance.surfaceReady, 'The cubic metal entrance material is loaded');

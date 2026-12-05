@@ -1,6 +1,6 @@
 # Occlusion procédurale du sol
 
-Le matériau PBR de la halle ajoute deux effets à partir des dix panneaux posés au sol : une ombre de contact autour du socle et une atténuation des reflets du décor dans les directions occultées par les panneaux. Le masque du sol repose sur la hauteur et la normale géométrique en coordonnées monde. Le matériau et les textures restent partagés entre les cinq parties de l’architecture ; aucun découpage du mesh ou passage par Blender n’est nécessaire.
+Le matériau PBR de la halle ajoute deux effets à partir des panneaux posés au sol : une ombre de contact autour du socle et une atténuation des reflets du décor dans les directions occultées par les panneaux. Le masque du sol repose sur la hauteur et la normale géométrique en coordonnées monde. Le matériau et les textures restent partagés entre les cinq parties de l’architecture ; aucun découpage du mesh ou passage par Blender n’est nécessaire.
 
 ## Données et réglages
 

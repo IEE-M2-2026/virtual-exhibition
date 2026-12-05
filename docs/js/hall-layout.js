@@ -25,6 +25,28 @@ const entryWallZones = [
   { id: 'entry-wall-right', centre: [19.78, 0, -.7], width: 4, heights: [2.5, 3.5] },
 ];
 
+const foregroundZone = { id: 'floor-central-negative', centre: [-5.2, 0, -4.8], width: 4.2 };
+const upperWallZone = { id: 'entry-wall-upper', centre: [19.78, 5.8, -1.4], width: 4 };
+
+function redistributeCorner(layout, floorY) {
+  // Move the existing corner contributions without changing catalogue identities
+  // or disturbing any other placement. Keep room for larger future catalogues.
+  const corner = layout.filter(panel => panel.zone === 'far-wall').sort((a, b) => b.position[1] - a.position[1]);
+  const split = Math.ceil(corner.length / 2);
+  for (const [zone, group, floor] of [[foregroundZone, corner.slice(0, split), true], [upperWallZone, corner.slice(split), false]]) {
+    group.forEach((panel, slot) => {
+      panel.zone = zone.id;
+      panel.kind = floor ? 'floor' : 'wall';
+      panel.rotation = floor ? Math.PI / 4 : -Math.PI / 2;
+      panel.normal = [Math.sin(panel.rotation), 0, Math.cos(panel.rotation)];
+      const offset = (slot - (group.length - 1) / 2) * zone.width / group.length;
+      panel.position = floor
+        ? [zone.centre[0] + offset, floorY + panel.height / 2 + panelFrame.border + panelFrame.plinthHeight, zone.centre[2]]
+        : [zone.centre[0], zone.centre[1] + floorY - .2, zone.centre[2] + offset];
+    });
+  }
+}
+
 function redistributeCentralWall(layout, floorY) {
   const central = layout.filter(panel => panel.zone.startsWith('central-'));
   if (central.length < 4) return;
@@ -61,7 +83,8 @@ function redistributeCentralWall(layout, floorY) {
 
 export function hangingTourOrder(layout) {
   const zones = hangingZones.flatMap(zone => zone.id === 'mezzanine-middle'
-    ? [zone.id, ...entryWallZones.map(entry => entry.id)] : [zone.id]);
+    ? [zone.id, ...entryWallZones.map(entry => entry.id), upperWallZone.id]
+    : zone.id === 'central-west' ? [zone.id, foregroundZone.id] : [zone.id]);
   return zones.flatMap(zone => layout.flatMap((panel, index) => panel.zone === zone ? [index] : []));
 }
 
@@ -112,6 +135,7 @@ export function createHangingLayout(posters, floorY = .2) {
     }
   });
   redistributeCentralWall(result, floorY);
+  redistributeCorner(result, floorY);
   return result;
 }
 

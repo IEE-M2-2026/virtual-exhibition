@@ -94,6 +94,8 @@ try {
     { name: 'central-wall-visitor', position: [0,2.5,-5.3], target: [0,2.6,-9.78] },
     { name: 'entry-wall-hanging', position: [14,4,0], target: [20,4,0], span: 17 },
     { name: 'entry-wall-visitor', position: [12,2.1,1.8], target: [20,2.7,-3] },
+    { name: 'corner-floor-context', position: [-1,2.1,-.7], target: [-6,2.2,-9.6] },
+    { name: 'entry-wall-upper-context', position: [13,2.1,0], target: [20,4,-2.8] },
     { name: 'reverse', position: [-16,2.1,0], target: [12,2,0] },
     { name: 'side-negative', position: [0,4,5], target: [0,4,-10], span: 25, empty: true },
     { name: 'side-positive', position: [0,4,-5], target: [0,4,10], span: 25, empty: true },
@@ -109,7 +111,7 @@ try {
   const hanging = await page.evaluate(async () => (await import('./js/hall.js')).getDiagnostics().hanging);
   await writeFile(join(output, 'hanging.json'), JSON.stringify(hanging, null, 2));
   await page.evaluate(() => globalThis.__hallSurvey.view({ position:[16,2.1,0], target:[-8,2,0] }));
-  for (const [name, predicate] of process.argv.includes('--scan-only') || effectsOnly ? [] : [['floor-detail', item => item.kind === 'floor'], ['wall-high', item => item.kind === 'wall' && item.position[1] > 3], ['suspended-detail', item => item.kind === 'suspended']]) {
+  for (const [name, predicate] of process.argv.includes('--scan-only') || effectsOnly ? [] : [['floor-detail', item => item.kind === 'floor'], ['wall-high', item => item.kind === 'wall' && item.position[1] > 3], ['suspended-detail', item => item.kind === 'suspended'], ['corner-floor-detail', item => item.zone === 'floor-central-negative'], ['entry-wall-upper-detail', item => item.zone === 'entry-wall-upper']]) {
     const index = hanging.findIndex(predicate);
     if (index < 0) continue;
     await page.locator('#hall-select').selectOption(String(index));
