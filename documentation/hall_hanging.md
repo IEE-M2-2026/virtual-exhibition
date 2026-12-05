@@ -9,8 +9,10 @@ La halle a été relevée à partir des cinq GLB réellement chargés dans le na
 | Implantation | Affiches | Disposition |
 | --- | ---: | --- |
 | Sur socles | 10 | Cinq îlots de deux panneaux, à 45° par rapport aux axes de la halle |
-| Aux murs | 13 | Deux sous la mezzanine, neuf dans trois groupes sur le mur central, deux sur le pan plein du fond |
+| Aux murs | 13 | Deux sous la mezzanine, cinq dans trois groupes sur le mur central, deux sur le pan plein du fond, quatre sur le mur de briques côté entrée |
 | Suspendues | 6 | Trois groupes de deux, en retrait des fenêtres, avec hauteurs et orientations variées |
+
+Le mur central est allégé de quatre affiches, transférées sur le mur de briques côté entrée. Les positions des dix panneaux au sol et des six suspensions sont conservées. Les nouveaux groupes s’insèrent dans le parcours de visite. La redistribution est plafonnée à quatre affiches, et tient compte de leur largeur pour conserver de l’espace sur le mur de briques lorsque le catalogue évolue.
 
 Toutes les contributions ont la même hauteur d’image (environ 1,84 m pour les 29 affiches actuelles), leurs proportions étant conservées. Les panneaux au sol sont verticaux. Le cadre se prolonge jusqu’au sol par un bloc plein de 15 cm de haut, de même largeur et de même épaisseur (8 cm). Cadre et socle constituent un seul volume continu, sans pieds ni semelle débordante. Les suspensions rejoignent le plafond par deux câbles dont la longueur est calculée par intersection avec la toiture.
 
@@ -21,6 +23,16 @@ Le calcul garantit au moins un tiers d’affiches au sol lorsque le nombre d’a
 La bande centrale de cinq mètres reste dégagée. Les deux travées de la mezzanine ont été distinguées pour éviter le poteau intermédiaire. L’escalier (X entre environ −12 et −6, contre le mur plein) reste libre. Les groupes du mur central ont été resserrés à l’intérieur des travées pour éviter les poteaux, puis abaissés sous les luminaires après contrôle des lignes de visée.
 
 ![Vue depuis le fond](img/hall-hanging-reverse.jpg)
+
+## Rééquilibrage des murs
+
+Le grand mur central ne porte plus que cinq affiches, espacées en trois groupes. Quatre contributions précédemment placées sur ce mur rejoignent les deux groupes du mur de briques à X = 19,78, face à la halle. La grille d’aération et les installations électriques restent visibles. Les cadrages de visite sont adaptés à cette orientation perpendiculaire.
+
+![Mur central allégé](img/hall-central-wall-open.jpg)
+
+![Nouveaux groupes sur le mur de briques](img/hall-brick-wall-hanging.jpg)
+
+La redistribution conserve les identifiants des affiches et ne change ni les œuvres ni les positions des panneaux au sol et des suspensions. Le sélecteur et les boutons de visite suivent les groupes réels, tandis que les liens directs restent inchangés.
 
 ## Parcours et lecture
 

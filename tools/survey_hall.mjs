@@ -66,10 +66,10 @@ globalThis.__hallSurvey = {
    if(hit) hits.push({side:sign,origin:[x,y,0],point:hit.point.toArray(),normal:hit.face.normal.clone().transformDirection(hit.object.matrixWorld).toArray(),mesh:hit.object.name});
   }
   const endHits=[];
-  for(let z=-9;z<=9;z+=.25)for(let y=.45;y<=6.5;y+=.25){
-   const ray=new THREE.Raycaster(new THREE.Vector3(0,y,z),new THREE.Vector3(-1,0,0),0,22);
+  for(const sign of [-1,1])for(let z=-9;z<=9;z+=.25)for(let y=.45;y<=6.5;y+=.25){
+   const ray=new THREE.Raycaster(new THREE.Vector3(0,y,z),new THREE.Vector3(sign,0,0),0,22);
    const hit=ray.intersectObjects(garageMeshes,false)[0];
-   endHits.push({origin:[0,y,z],point:hit?.point.toArray()||null,mesh:hit?.object.name||null});
+   endHits.push({side:sign,origin:[0,y,z],point:hit?.point.toArray()||null,mesh:hit?.object.name||null});
   }
   return { hits, endHits, meshes:garageMeshes.map(mesh=>({name:mesh.name,bounds:new THREE.Box3().setFromObject(mesh).toArray?.() || {min:new THREE.Box3().setFromObject(mesh).min.toArray(),max:new THREE.Box3().setFromObject(mesh).max.toArray()}})) };
  }
@@ -91,6 +91,9 @@ try {
     { name: 'entrance', position: [16,2.1,0], target: [-8,2,0] },
     { name: 'entrance-close', position: [-14,2.6,4], target: [-20.1,2.3,0] },
     { name: 'solid-wall-hanging', position: [0,3.8,5], target: [0,3.8,-10], span: 25 },
+    { name: 'central-wall-visitor', position: [0,2.5,-5.3], target: [0,2.6,-9.78] },
+    { name: 'entry-wall-hanging', position: [14,4,0], target: [20,4,0], span: 17 },
+    { name: 'entry-wall-visitor', position: [12,2.1,1.8], target: [20,2.7,-3] },
     { name: 'reverse', position: [-16,2.1,0], target: [12,2,0] },
     { name: 'side-negative', position: [0,4,5], target: [0,4,-10], span: 25, empty: true },
     { name: 'side-positive', position: [0,4,-5], target: [0,4,10], span: 25, empty: true },

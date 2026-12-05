@@ -19,6 +19,52 @@ export const hangingZones = [
   { id: 'floor-east-positive', kind: 'floor', centre: [5.2, 0, 4.1], width: 6, rows: 1, weight: 2, rotation: Math.PI },
 ];
 
+// Spare brick wall at X=20, away from the vent and electrical fittings.
+const entryWallZones = [
+  { id: 'entry-wall-left', centre: [19.78, 0, -5.8], width: 3.8, heights: [3.4, 1.95] },
+  { id: 'entry-wall-right', centre: [19.78, 0, -.7], width: 4, heights: [2.5, 3.5] },
+];
+
+function redistributeCentralWall(layout, floorY) {
+  const central = layout.filter(panel => panel.zone.startsWith('central-'));
+  if (central.length < 4) return;
+  const widest = Math.max(...central.map(panel => panel.width + 2 * panelFrame.border));
+  const capacity = entryWallZones.map(zone => Math.max(0, Math.min(2, Math.floor(zone.width / (widest + .12)))));
+  const count = Math.min(4, Math.round(central.length * 4 / 9), central.length - 3, capacity[0] + capacity[1]);
+  if (!count) return;
+  // Select existing wall contributions only: floor/suspended identities and sizes
+  // remain untouched, even though the guided tour now includes two extra groups.
+  const moved = Array.from({ length: count }, (_, i) => central[Math.floor((i + .5) * central.length / count)]);
+  let split = Math.min(capacity[0], Math.ceil(count / 2));
+  if (count - split > capacity[1]) split = count - capacity[1];
+  entryWallZones.forEach((zone, i) => {
+    const group = i ? moved.slice(split) : moved.slice(0, split);
+    group.forEach((panel, slot) => {
+      panel.zone = zone.id;
+      panel.rotation = -Math.PI / 2;
+      panel.normal = [-1, 0, 0];
+      panel.position = [zone.centre[0], zone.heights[slot % zone.heights.length] + floorY - .2,
+        zone.centre[2] + (slot - (group.length - 1) / 2) * zone.width / group.length];
+    });
+  });
+  // Open the remaining central groups rather than leaving gaps in the old grid.
+  for (const zone of hangingZones.filter(zone => zone.id.startsWith('central-'))) {
+    const kept = central.filter(panel => panel.zone === zone.id);
+    // With a small catalogue, wider formats can still need the original grid.
+    if (kept.some(panel => panel.width + 2 * panelFrame.border >= zone.width / kept.length)) continue;
+    kept.forEach((panel, i) => {
+      panel.position[0] = zone.centre[0] + (i - (kept.length - 1) / 2) * zone.width / kept.length;
+      panel.position[1] = (kept.length === 1 ? 2.6 : [2.1, 3.2][i % 2]) + floorY - .2;
+    });
+  }
+}
+
+export function hangingTourOrder(layout) {
+  const zones = hangingZones.flatMap(zone => zone.id === 'mezzanine-middle'
+    ? [zone.id, ...entryWallZones.map(entry => entry.id)] : [zone.id]);
+  return zones.flatMap(zone => layout.flatMap((panel, index) => panel.zone === zone ? [index] : []));
+}
+
 // Largest remainders keep groups balanced when the public catalogue changes.
 function allocate(count) {
   const total = hangingZones.reduce((sum, zone) => sum + zone.weight, 0);
@@ -65,6 +111,7 @@ export function createHangingLayout(posters, floorY = .2) {
       result.push({ poster, zone: zone.id, kind: zone.kind, position: [x, y + (zone.lift || 0) + floorY - .2, z], rotation, normal, width, height });
     }
   });
+  redistributeCentralWall(result, floorY);
   return result;
 }
 

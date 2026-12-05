@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { createHangingLayout, viewingPosition, hangingObstacles, movementClear, navigationPath, panelFrame } from './hall-layout.js';
+import { createHangingLayout, viewingPosition, hangingObstacles, movementClear, navigationPath, panelFrame, hangingTourOrder } from './hall-layout.js';
 import { cubicBoxGeometry } from './entrance.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
@@ -190,8 +190,10 @@ function createPanels(posters) {
     }
     const normal = new THREE.Vector3(...placement.normal);
     panels.push({ poster, image, material, group, normal, placement, thumbnail: null });
-    tourOrder.push(index);
-    select.add(new Option(`${index + 1}. ${poster.metadata.title || 'Affiche sans titre'}`, String(index)));
+  });
+  tourOrder.push(...hangingTourOrder(panels.map(panel => panel.placement)));
+  tourOrder.forEach((index, position) => {
+    select.add(new Option(`${position + 1}. ${panels[index].poster.metadata.title || 'Affiche sans titre'}`, String(index)));
   });
   navigationObstacles = hangingObstacles(panels.map(panel => panel.placement));
   setGarageFloorPanels(garageMaterial, panels.map(panel => panel.placement), panelFrame);
