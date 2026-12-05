@@ -13,6 +13,7 @@ Rebuild docs/ after adding or changing originals in res/posters/:
   - check that every original has an entry in res/posters.json (never modified);
   - replace all normalized posters and the shared 2D/3D catalogue;
   - export the existing collective poster for the project page;
+  - prepare the local painted-metal entrance textures;
   - rebuild the locally bundled Three.js modules;
   - refresh and verify frontend cache hashes and existing garage assets.
 
@@ -88,6 +89,9 @@ printf '\nNormalizing the complete poster collection…\n'
 "$python_bin" tools/prepare_posters.py --encoder "$encoder"
 printf '\nExporting the collective poster for the project page…\n'
 "$python_bin" tools/export_collective_poster.py
+printf '\nPreparing the entrance material…\n'
+"$python_bin" tools/prepare_entrance.py
+"$python_bin" -m unittest discover -s tools -p 'test_entrance_assets.py'
 printf '\nBundling Three.js and updating frontend versions…\n'
 node tools/vendor_three.mjs
 "$python_bin" tools/version_frontend.py

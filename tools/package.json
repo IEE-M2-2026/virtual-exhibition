@@ -6,6 +6,8 @@
     "test:gallery": "node test_gallery.mjs",
     "test:instagram": "node test_instagram.mjs",
     "test:hall": "node test_hall.mjs",
+    "test:hall-layout": "node test_hall_layout.mjs",
+    "survey:hall": "node survey_hall.mjs",
     "vendor:three": "node vendor_three.mjs",
     "version:site": "python3 version_frontend.py",
     "check:site": "python3 version_frontend.py --check"

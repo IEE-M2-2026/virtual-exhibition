@@ -1,8 +1,10 @@
 import * as THREE from 'three';
+import { createHangingLayout, viewingPosition, hangingObstacles, movementClear, navigationPath, panelFrame } from './hall-layout.js';
+import { cubicBoxGeometry } from './entrance.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { HDRCubeTextureLoader } from 'three/addons/loaders/HDRCubeTextureLoader.js';
-import { createGarageMaterial, setGarageSurface, setGarageAO, setGarageProbe } from './garage-material.js';
+import { createGarageMaterial, setGarageSurface, setGarageAO, setGarageProbe, setGarageFloorPanels } from './garage-material.js';
 
 const siteRoot = new URL('./', document.baseURI);
 const canvas = document.querySelector('#hall-canvas');
@@ -18,6 +20,8 @@ const author = document.querySelector('#hall-author');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const keys = new Set();
 const garageMeshes = [];
+const entranceMeshes = [];
+let navigationObstacles = [], entranceMaterial, entranceManifest, entranceSurfaceReady = false;
 const panels = [];
 const tourOrder = [];
 const raycaster = new THREE.Raycaster();
@@ -124,6 +128,7 @@ async function loadReflectionProbe() {
   cube.dispose();
   for (const face of cube.images) face.dispose();
   setGarageProbe(garageMaterial, probeTarget.texture, settings);
+  if (entranceMaterial) setGarageProbe(entranceMaterial, probeTarget.texture, settings);
   probeReady = true;
   dirty = true;
 }
@@ -146,40 +151,50 @@ async function loadPart(part) {
 }
 
 function createPanels(posters) {
-  const columns = Math.ceil(posters.length / 2);
-  const spacing = columns > 1 ? 26 / (columns - 1) : 0;
   const backingMaterial = new THREE.MeshStandardMaterial({ color: 0x343735, roughness: 0.92 });
+  const cableMaterial = new THREE.LineBasicMaterial({ color: 0x626568 });
   const geometry = new THREE.PlaneGeometry(1, 1);
   select.add(new Option('Vue d’ensemble', ''));
-  posters.forEach((poster, index) => {
-    const ratio = poster.images.texture.width / poster.images.texture.height;
-    const height = Math.min(3.2, columns > 1 ? spacing * 0.72 / ratio : 3.2);
-    const width = height * ratio;
-    const side = index % 2 === 0 ? -1 : 1;
-    const x = columns > 1 ? 13 - Math.floor(index / 2) * spacing : 0;
+  createHangingLayout(posters, manifest.floor_y).forEach((placement, index) => {
+    const { poster, width, height } = placement;
     const group = new THREE.Group();
-    group.position.set(x, manifest.floor_y + 0.35 + height / 2, side * 5.7);
-    group.rotation.y = side === -1 ? 0 : Math.PI;
-    const backing = new THREE.Mesh(new THREE.BoxGeometry(width + 0.12, height + 0.12, 0.08), backingMaterial);
+    group.position.fromArray(placement.position);
+    group.rotation.y = placement.rotation;
+    const plinth = placement.kind === 'floor' ? panelFrame.plinthHeight : 0;
+    // One continuous volume: the frame extends down to the floor without a seam.
+    const backing = new THREE.Mesh(new THREE.BoxGeometry(width + 2 * panelFrame.border, height + 2 * panelFrame.border + plinth, panelFrame.depth), backingMaterial);
+    backing.position.y = -plinth / 2;
     backing.castShadow = backing.receiveShadow = true;
+    backing.name = `poster-backing-${index}`;
+    backing.userData.posterIndex = index;
     const material = new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false });
     const image = new THREE.Mesh(geometry, material);
     image.scale.set(width, height, 1);
-    image.position.z = 0.045;
+    image.position.z = panelFrame.depth / 2 + .005;
     image.userData.posterIndex = index;
+    image.name = `poster-${index}`;
     group.add(backing, image);
     scene.add(group);
-    const normal = new THREE.Vector3(0, 0, -side);
-    panels.push({ poster, image, material, group, normal, thumbnail: null });
+    if (placement.kind === 'suspended') {
+      // Roof parts are already present when the early visit opens.
+      group.updateMatrixWorld(true);
+      for (const x of [-width * .34, width * .34]) {
+        const bottom = new THREE.Vector3(x, height / 2 + .05, -.025);
+        const world = group.localToWorld(bottom.clone());
+        const roof = new THREE.Raycaster(world, new THREE.Vector3(0, 1, 0), .05, 12).intersectObjects(garageMeshes, false)[0];
+        if (!roof) continue;
+        const top = group.worldToLocal(roof.point.clone());
+        const cable = new THREE.Line(new THREE.BufferGeometry().setFromPoints([bottom, top]), cableMaterial);
+        group.add(cable);
+      }
+    }
+    const normal = new THREE.Vector3(...placement.normal);
+    panels.push({ poster, image, material, group, normal, placement, thumbnail: null });
+    tourOrder.push(index);
+    select.add(new Option(`${index + 1}. ${poster.metadata.title || 'Affiche sans titre'}`, String(index)));
   });
-  // Follow one row to its end, then return along the opposite row.
-  // Keep catalogue indices for picking, texture loading and direct links.
-  const indices = panels.map((_, index) => index);
-  tourOrder.push(...indices.filter((index) => index % 2 === 0),
-    ...indices.filter((index) => index % 2 === 1).reverse());
-  tourOrder.forEach((index, position) => {
-    select.add(new Option(`${position + 1}. ${panels[index].poster.metadata.title || 'Affiche sans titre'}`, String(index)));
-  });
+  navigationObstacles = hangingObstacles(panels.map(panel => panel.placement));
+  setGarageFloorPanels(garageMaterial, panels.map(panel => panel.placement), panelFrame);
 }
 
 async function loadThumbnails() {
@@ -244,7 +259,10 @@ function moveTo(position, target, immediate = false) {
     pitch = angles.pitch;
     transition = null;
   } else {
-    transition = { start: performance.now(), from: camera.position.clone(), to: position, fromYaw: yaw, toYaw: endYaw, fromPitch: pitch, toPitch: angles.pitch };
+    const route = navigationPath(camera.position.toArray(), position.toArray(), navigationObstacles, manifest.walk_bounds, manifest.floor_y + 1.7).map(point => new THREE.Vector3(...point));
+    const lengths = route.slice(1).map((point, index) => point.distanceTo(route[index]));
+    const length = lengths.reduce((sum, value) => sum + value, 0);
+    transition = { start: performance.now(), route, lengths, length, duration: Math.min(2400, Math.max(850, length * 95)), fromYaw: yaw, toYaw: endYaw, fromPitch: pitch, toPitch: angles.pitch };
   }
   dirty = true;
 }
@@ -263,8 +281,7 @@ function goToPoster(index, updateHash = true) {
     if (updateHash) history.replaceState(null, '', `${location.pathname}${location.search}`);
   } else {
     const panel = panels[index];
-    const position = panel.group.position.clone().addScaledVector(panel.normal, 4.8);
-    position.y = manifest.floor_y + 1.7;
+    const position = new THREE.Vector3(...viewingPosition(panel.placement, camera.aspect, manifest.floor_y, manifest.walk_bounds));
     moveTo(position, panel.group.position.clone());
     select.value = String(index);
     title.textContent = panel.poster.metadata.title || 'Affiche sans titre';
@@ -293,16 +310,20 @@ function syncHash() {
   goToPoster(index, false);
 }
 
-function clampPosition() {
-  camera.position.x = THREE.MathUtils.clamp(camera.position.x, ...manifest.walk_bounds.x);
-  camera.position.z = THREE.MathUtils.clamp(camera.position.z, ...manifest.walk_bounds.z);
-}
 
 function walk(forward, sideways) {
   transition = null;
-  camera.position.x += -Math.sin(yaw) * forward + Math.cos(yaw) * sideways;
-  camera.position.z += -Math.cos(yaw) * forward - Math.sin(yaw) * sideways;
-  clampPosition();
+  camera.position.y = manifest.floor_y + 1.7;
+  const from = camera.position.toArray();
+  const to = [THREE.MathUtils.clamp(from[0] - Math.sin(yaw) * forward + Math.cos(yaw) * sideways, ...manifest.walk_bounds.x), from[1],
+    THREE.MathUtils.clamp(from[2] - Math.cos(yaw) * forward - Math.sin(yaw) * sideways, ...manifest.walk_bounds.z)];
+  if (movementClear(from, to, navigationObstacles)) camera.position.fromArray(to);
+  else {
+    const slide = [to[0], from[1], from[2]];
+    if (movementClear(from, slide, navigationObstacles)) camera.position.fromArray(slide);
+    const next = [camera.position.x, from[1], to[2]];
+    if (movementClear(camera.position.toArray(), next, navigationObstacles)) camera.position.fromArray(next);
+  }
   dirty = true;
 }
 
@@ -337,7 +358,7 @@ function bindControls() {
     if (!pointer.moved) {
       const rect = canvas.getBoundingClientRect();
       raycaster.setFromCamera(new THREE.Vector2((event.clientX - rect.left) / rect.width * 2 - 1, -(event.clientY - rect.top) / rect.height * 2 + 1), camera);
-      const first = raycaster.intersectObjects([...garageMeshes, ...panels.map((panel) => panel.image)], false)[0];
+      const first = raycaster.intersectObjects([...garageMeshes, ...entranceMeshes, ...panels.flatMap(panel => panel.group.children.filter(child => child.isMesh))], false)[0];
       if (first?.object.userData.posterIndex !== undefined) goToPoster(first.object.userData.posterIndex);
     }
     pointer = null;
@@ -361,9 +382,12 @@ function tick(time) {
   const delta = Math.min((time - previousTime) / 1000 || 0, 0.05);
   previousTime = time;
   if (transition) {
-    const amount = Math.min(1, (time - transition.start) / 850);
+    const amount = Math.min(1, (time - transition.start) / transition.duration);
     const eased = amount * amount * (3 - 2 * amount);
-    camera.position.lerpVectors(transition.from, transition.to, eased);
+    let distance = eased * transition.length;
+    let segment = 0;
+    while (segment < transition.lengths.length - 1 && distance > transition.lengths[segment]) distance -= transition.lengths[segment++];
+    camera.position.lerpVectors(transition.route[segment], transition.route[segment + 1], transition.lengths[segment] ? Math.min(1, distance / transition.lengths[segment]) : 1);
     yaw = THREE.MathUtils.lerp(transition.fromYaw, transition.toYaw, eased);
     pitch = THREE.MathUtils.lerp(transition.fromPitch, transition.toPitch, eased);
     if (amount === 1) transition = null;
@@ -410,14 +434,27 @@ async function start() {
     renderer.setSize(width, height, false);
     camera.aspect = width / height;
     camera.updateProjectionMatrix();
+    if (ready && selected >= 0) {
+      const panel = panels[selected];
+      moveTo(new THREE.Vector3(...viewingPosition(panel.placement, camera.aspect, manifest.floor_y, manifest.walk_bounds)), panel.group.position.clone(), true);
+    }
     dirty = true;
   });
   resize.observe(canvas);
   renderer.setAnimationLoop(tick);
-  const [garage, catalog] = await Promise.all([fetchJSON('./models/garage/manifest.json'), fetchJSON('./data/posters.json')]);
+  const [garage, catalog, entrance] = await Promise.all([fetchJSON('./models/garage/manifest.json'), fetchJSON('./data/posters.json'), fetchJSON('./models/entrance/manifest.json')]);
   if (garage.schema_version !== 2 || catalog.schema_version !== 2) throw new Error('Unsupported manifest');
   manifest = garage;
+  entranceManifest = entrance;
   createLighting();
+  entranceMaterial = createGarageMaterial(manifest.lighting);
+  entranceMaterial.color.set(0x727d6a);
+  const door = new THREE.Mesh(cubicBoxGeometry(entrance.size, entrance.tile_metres), entranceMaterial);
+  door.name = 'Entrance block';
+  door.position.fromArray(entrance.position);
+  door.castShadow = door.receiveShadow = true;
+  scene.add(door);
+  entranceMeshes.push(door);
   moveTo(new THREE.Vector3(...manifest.overview.position), new THREE.Vector3(...manifest.overview.target), true);
   garageMaterial = createGarageMaterial(manifest.lighting);
   loadingLabel.textContent = 'Ouverture du garage…';
@@ -449,6 +486,24 @@ async function start() {
   notice.textContent = 'Vous pouvez commencer la visite. Les détails du lieu arrivent…';
   const remaining = manifest.parts.filter((part) => manifest.remaining_parts.includes(part.id));
   const results = await Promise.allSettled([
+    Promise.all([
+      textureLoader.loadAsync(assetURL(entrance.textures.albedo)),
+      textureLoader.loadAsync(assetURL(entrance.textures.normal)),
+      textureLoader.loadAsync(assetURL(entrance.textures.surface)),
+    ]).then(([albedo, normal, surface]) => {
+      entranceMaterial.color.set(0xffffff);
+      for (const texture of [albedo, normal, surface]) {
+        configureTexture(texture, texture === albedo);
+        texture.wrapS = texture.wrapT = THREE.RepeatWrapping;
+      }
+      entranceMaterial.map = albedo;
+      entranceMaterial.normalMap = normal;
+      setGarageSurface(entranceMaterial, surface);
+      entranceMaterial.aoMap = surface;
+      entranceMaterial.needsUpdate = true;
+      entranceSurfaceReady = true;
+      dirty = true;
+    }),
     loadHDRSky(),
     loadReflectionProbe(),
     ...remaining.map(loadPart),
@@ -479,10 +534,33 @@ async function start() {
   progress.value = 1;
 }
 
+// Geometric visibility check; invoked by diagnostics only, never on every frame.
+function selectedVisibility() {
+  if (selected < 0 || !camera) return null;
+  scene.updateMatrixWorld(true);
+  const view = camera.clone();
+  view.quaternion.setFromEuler(new THREE.Euler(pitch, yaw, 0, 'YXZ'));
+  view.updateMatrixWorld(true);
+  const blockers = [...garageMeshes, ...entranceMeshes, ...panels.flatMap((panel, index) => index === selected ? [] : panel.group.children.filter(child => child.isMesh))];
+  let blockedSamples = 0, insideFrame = true, firstBlock = null;
+  for (const x of [-.49, 0, .49]) for (const y of [-.49, 0, .49]) {
+    const point = panels[selected].image.localToWorld(new THREE.Vector3(x, y, 0));
+    const projected = point.clone().project(view);
+    insideFrame &&= Math.abs(projected.x) < .96 && Math.abs(projected.y) < .96 && Math.abs(projected.z) < 1;
+    const ray = point.clone().sub(view.position);
+    const distance = ray.length();
+    const hits = new THREE.Raycaster(view.position, ray.normalize(), .08, distance - .03).intersectObjects(blockers, false);
+    if (hits.length) { blockedSamples += 1; firstBlock ||= { mesh: hits[0].object.name, point: hits[0].point.toArray() }; }
+  }
+  return { insideFrame, blockedSamples, firstBlock };
+}
+
 // Read-only diagnostics for asset-sharing and rendering checks during development.
 export function getDiagnostics() {
   return {
     state: stage.dataset.state, parts: loadedParts, posters: panels.length,
+    entrance: { surfaceReady: entranceSurfaceReady, position: entranceManifest?.position, size: entranceManifest?.size, tileMetres: entranceManifest?.tile_metres,
+      openingBlocked: entranceMeshes.length > 0 && new THREE.Raycaster(new THREE.Vector3(0, 2, 0), new THREE.Vector3(-1, 0, 0), .08, 22).intersectObjects([...garageMeshes, ...entranceMeshes], false)[0]?.object === entranceMeshes[0] },
     garageMaterials: new Set(garageMeshes.map((mesh) => mesh.material)).size,
     sharedSurface: Boolean(garageMaterial?.roughnessMap && garageMaterial.roughnessMap === garageMaterial.metalnessMap),
     aoChannel: garageMaterial?.aoMap?.channel,
@@ -491,9 +569,15 @@ export function getDiagnostics() {
     sunIntensity: manifest?.lighting.sun.intensity, fogDensity: scene?.fog?.density,
     probeIntensity: garageMaterial?.envMapIntensity,
     roughnessContrast: garageMaterial?.userData.probeUniforms.garageRoughnessContrast.value,
+    floorPanelOccluders: garageMaterial?.defines?.GARAGE_FLOOR_PANEL_COUNT || 0,
     highResolutionPosterTextures: highTexture ? 1 : 0,
     selected, camera: camera?.position.toArray(), triangles: renderer?.info.render.triangles,
     viewAngles: { yaw, pitch },
+    transitionActive: Boolean(transition), visibility: selectedVisibility(),
+    hanging: panels.map(panel => ({ id: panel.poster.id, zone: panel.placement.zone, kind: panel.placement.kind,
+      position: panel.group.position.toArray(), rotation: panel.group.rotation.y,
+      width: panel.placement.width, height: panel.placement.height,
+      view: viewingPosition(panel.placement, camera.aspect, manifest.floor_y, manifest.walk_bounds) })),
     drawCalls: renderer?.info.render.calls, gpuTextures: renderer?.info.memory.textures,
   };
 }

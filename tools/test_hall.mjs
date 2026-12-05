@@ -5,6 +5,8 @@ import { tmpdir } from 'node:os';
 import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium, firefox, expect } from '@playwright/test';
+import { hangingObstacles, movementClear, navigationPath } from '../docs/js/hall-layout.js';
+import { checkFloorOcclusion } from './check_floor_occlusion.mjs';
 import { checkHallLighting } from './check_hall_lighting.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../docs');
@@ -45,7 +47,7 @@ try {
   await page.goto(`${base}halle.html`);
   await expect(page.locator('#hall-stage')).toHaveAttribute('data-state', 'complete', { timeout: 45000 });
   const stats = await diagnostic();
-  console.log('Scene:', stats);
+  console.log('Scene:', { state: stats.state, parts: stats.parts, posters: stats.posters, triangles: stats.triangles, zones: new Set(stats.hanging.map(item => item.zone)).size });
   assert.equal(stats.parts, 5);
   assert.equal(stats.posters, catalog.posters.length);
   assert.equal(stats.garageMaterials, 1);
@@ -61,7 +63,7 @@ try {
   assert(stats.triangles > 10000, 'Real garage geometry rendered');
   for (const texture of ['albedo.webp', 'normal.webp', 'surface.webp', 'ao.webp', 'sky.hdr',
     ...['px', 'nx', 'py', 'ny', 'pz', 'nz'].map((face) => `hall-${face}.hdr`)]) {
-    assert.equal(requests.filter((url) => new URL(url).pathname.endsWith(texture)).length, 1, `One shared request for ${texture}`);
+    assert.equal(requests.filter((url) => new URL(url).pathname.endsWith('/models/garage/' + texture)).length, 1, `One shared request for ${texture}`);
   }
   assert(requests.every((url) => url.startsWith(base)), 'All runtime assets are hosted under the repository prefix');
   assert(!requests.some((url) => url.includes('/posters/detail/')), 'No full-resolution reading images in 3D');
@@ -94,28 +96,42 @@ try {
   await expect(page.locator('#hall-read')).toHaveAttribute('href', `./index.html#poster=${catalog.posters[0].id}`);
   await expect.poll(async () => (await diagnostic()).highResolutionPosterTextures).toBe(1);
   await page.screenshot({ path: join(artifacts, 'poster.png'), fullPage: true });
-  // Follow the actual camera positions: neighbours stay on the same side and
-  // move along the row, with only two crossings during a complete loop.
+  // Every contribution has one stop, grouped by the surveyed hanging areas.
   const tour = await page.locator('#hall-select option').evaluateAll((options) =>
     options.filter((option) => option.value !== '').map((option) => Number(option.value)));
   assert.deepEqual([...tour].sort((a, b) => a - b), catalog.posters.map((_, index) => index));
-  let previousStop = await diagnostic(), crossings = 0;
-  for (let position = 1; position <= tour.length; position += 1) {
-    await page.locator('#hall-next').click();
+  assert.equal(new Set(stats.hanging.map(item => item.zone)).size, 14);
+  assert(stats.hanging.some(item => item.kind === 'suspended'));
+  assert(stats.hanging.some(item => item.kind === 'wall'));
+  assert(stats.hanging.filter(item => item.kind === 'floor').length >= Math.ceil(catalog.posters.length / 3));
+  assert.equal(stats.floorPanelOccluders, stats.hanging.filter(item => item.kind === 'floor').length);
+  assert(stats.entrance.surfaceReady, 'The cubic metal entrance material is loaded');
+  assert(stats.entrance.openingBlocked, 'The entrance no longer opens onto a white void');
+  const cubeUV = await page.evaluate(async () => {
+    const { cubicBoxGeometry } = await import('./js/entrance.js');
+    const geometry = cubicBoxGeometry([.4, 4.2, 5.7], 2);
+    const uv = geometry.attributes.uv;
+    const spans = geometry.groups.map(group => {
+      const vertices = [...new Set(geometry.index.array.slice(group.start, group.start + group.count))];
+      const u = vertices.map(vertex => uv.getX(vertex)), v = vertices.map(vertex => uv.getY(vertex));
+      return [Math.max(...u) - Math.min(...u), Math.max(...v) - Math.min(...v)];
+    });
+    geometry.dispose();
+    return spans;
+  });
+  const expectedUV = [[2.85, 2.1], [2.85, 2.1], [.2, 2.85], [.2, 2.85], [.2, 2.1], [.2, 2.1]];
+  assert(cubeUV.every((face, i) => face.every((value, axis) => Math.abs(value - expectedUV[i][axis]) < 1e-5)), 'All six faces have metric cubic UVs');
+  for (let position = 0; position < tour.length; position += 1) {
+    if (position) await page.locator('#hall-next').click();
     const stop = await diagnostic();
-    assert.equal(stop.selected, tour[position % tour.length]);
-    await expect(page.locator('#hall-position')).toHaveText(`${position % tour.length + 1} / ${tour.length}`);
-    if (Math.abs(stop.camera[2] - previousStop.camera[2]) < 0.001) {
-      assert(Math.abs(stop.viewAngles.yaw - previousStop.viewAngles.yaw) < 0.001, 'Same-row navigation keeps the viewing direction');
-      if (tour.length > 1) {
-        assert((stop.camera[0] - previousStop.camera[0]) * Math.sign(stop.camera[2]) > 0, 'Visit adjacent posters in row order');
-      }
-    } else {
-      crossings += 1;
-    }
-    previousStop = stop;
+    assert.equal(stop.selected, tour[position]);
+    assert(stop.camera.every((value, axis) => Math.abs(value - stop.hanging[stop.selected].view[axis]) < .001));
+    assert(stop.visibility.insideFrame, `Poster ${stop.selected} must fit in the viewport`);
+    assert.equal(stop.visibility.blockedSamples, 0, `Poster ${stop.selected}: ${JSON.stringify(stop.visibility)}`);
+    await expect(page.locator('#hall-position')).toHaveText(`${position + 1} / ${tour.length}`);
   }
-  assert.equal(crossings, tour.length > 1 ? 2 : 0, 'Cross the hall only at row ends');
+  await page.locator('#hall-next').click();
+  assert.equal((await diagnostic()).selected, tour[0], 'The tour loops without skipping a poster');
   for (let position = tour.length - 1; position >= 0; position -= 1) {
     await page.locator('#hall-previous').click();
     assert.equal((await diagnostic()).selected, tour[position], 'Previous retraces the tour');
@@ -130,14 +146,27 @@ try {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   const firstStop = await diagnostic();
   await page.locator('#hall-next').click();
-  const nextX = firstStop.camera[0] - 26 / (Math.ceil(tour.length / 2) - 1);
+  const targetView = firstStop.hanging[tour[1]].view;
   await expect.poll(async () => {
     const frame = await diagnostic();
-    assert(Math.abs(frame.viewAngles.yaw - firstStop.viewAngles.yaw) < 0.001, 'Animated same-row movement never spins the camera');
-    return Math.abs(frame.camera[0] - nextX);
-  }).toBeLessThan(0.001);
+    assert(Math.abs(frame.viewAngles.yaw - firstStop.viewAngles.yaw) <= Math.PI + .001, 'Transitions use the shortest turn');
+    return Math.max(...frame.camera.map((value, axis) => Math.abs(value - targetView[axis])));
+  }).toBeLessThan(.001);
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.locator('#hall-previous').click();
+  const obstacles = hangingObstacles(stats.hanging);
+  const bounds = { x: [-17.5, 17.5], z: [-7.8, 7.8] };
+  const detour = tour.findIndex((index, i) => navigationPath(stats.hanging[index].view, stats.hanging[tour[(i + 1) % tour.length]].view, obstacles, bounds).length > 2);
+  assert(detour >= 0, 'At least one transition needs to go around an island');
+  await page.locator('#hall-select').selectOption(String(tour[detour]));
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.locator('#hall-next').click();
+  await expect.poll(async () => {
+    const frame = await diagnostic();
+    assert(movementClear(frame.camera, frame.camera, obstacles), 'Animated camera remains outside all panel footprints');
+    return frame.transitionActive;
+  }, { timeout: 6000, intervals: [40, 60, 100] }).toBe(false);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.locator('#hall-select').selectOption(String(tour[0]));
   const before = (await diagnostic()).camera;
   await page.locator('#hall-canvas').focus();
   await page.keyboard.down('z');
@@ -161,6 +190,14 @@ try {
   await page.locator('#hall-next').click();
   await expect(page.locator('#hall-title')).toHaveText(catalog.posters[0].metadata.title);
   await page.screenshot({ path: join(artifacts, 'mobile.png'), fullPage: true });
+  for (const index of tour) {
+    await page.locator('#hall-select').selectOption(String(index));
+    const mobile = await diagnostic();
+    assert(mobile.visibility.insideFrame, `Mobile framing for poster ${index}`);
+    assert.equal(mobile.visibility.blockedSamples, 0, `Mobile visibility for poster ${index}`);
+  }
+  await page.locator('#hall-next').click();
+
   if (!useFirefox) {
     const touchStart = await diagnostic();
     const bounds = await page.locator('#hall-canvas').boundingBox();
@@ -195,6 +232,7 @@ try {
   await expect(page.locator('#hall-stage')).toHaveAttribute('data-state', 'complete', { timeout: 30000 });
   await page.unroute('**/garage-e.glb?*');
   await checkHallLighting(page);
+  await checkFloorOcclusion(page);
   assert.deepEqual(exceptions, []);
   assert.deepEqual(errors, []);
 
@@ -220,7 +258,7 @@ try {
   await expect(fallback.locator('#hall-error')).toBeVisible();
   await expect(fallback.getByRole('link', { name: 'Voir les affiches en 2D', exact: true })).toHaveAttribute('href', './index.html');
   await fallback.close();
-  console.log('PASS: real WebGL garage; 5 parts; single shared material/atlas; progressive opening; poster navigation, keyboard movement, resolution eviction; mobile; deep links; no-WebGL fallback.');
+  console.log('PASS: real WebGL garage; 5 parts; single shared material/atlas; progressive opening; mixed hanging, every poster unobstructed on desktop/mobile, poster navigation, keyboard movement, resolution eviction; mobile; deep links; no-WebGL fallback.');
 } finally {
   await browser?.close();
   await new Promise((done) => server.close(done));

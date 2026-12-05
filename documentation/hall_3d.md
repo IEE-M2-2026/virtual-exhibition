@@ -44,7 +44,7 @@ The HDR output retains scene-linear lighting (see [Blender's colour pipeline](ht
 
 Three prefilters the cubemap with PMREM for roughness-dependent reflections. The garage shader intersects each world-space reflection ray with the proxy box `[-20, 0.2, -10]` to `[20, 11.4, 10]`, then samples in the direction from the capture position to that intersection. This is **box-projected environment mapping**: reflections respond to the surface position and viewing direction instead of behaving like an infinitely distant sky. Zero ray components and small geometry protrusions are handled explicitly. Only the specular lookup receives this positional correction; diffuse environment lighting retains the standard irradiance calculation.
 
-This single rectangular proxy approximates the hall's envelope; interior pillars, stairs and the pitched roof are not exact reflection geometry. It is a static reflection capture, not ray tracing or screen-space reflections. No poster reflections are implemented. The supplied surface maps remain shared; the shader increases roughness-map contrast across all architectural surfaces as described below. Metallic values are unchanged.
+This single rectangular proxy approximates the hall's envelope; interior pillars, stairs and the pitched roof are not exact reflection geometry. It is a static reflection capture, not ray tracing or screen-space reflections. The floor now applies [analytic panel occlusion](floor_occlusion.md): it masks the environment reflection behind grounded panels and adds a local contact term. Coloured poster images remain absent from the capture. The supplied surface maps remain shared; the shader increases roughness-map contrast across all architectural surfaces as described below. Metallic values are unchanged.
 
 ### Global roughness contrast
 
@@ -95,15 +95,15 @@ Measured raw file sizes including HDR lighting:
 
 These numbers exclude poster images and HTTP compression; they are not elapsed loading times. The original four PNG maps total about 58.6 MiB. The four runtime garage maps represent roughly 64 MiB of decoded RGBA8 GPU data with mipmaps, before posters, environment, shadows and render buffers. Texture sharing saves GPU allocations as well as requests. Pixel ratio is capped at 1.5; static views render only when something changes. A small procedural environment serves as a fallback while the HDR assets load. The temporary source cubemap is disposed after PMREM conversion. A missing reflection face leaves the visit usable with the sky environment and a partial-load notice.
 
-## Visit and provisional poster placement
+## Visit and poster placement
 
 - Drag with a mouse or one finger to grab the view: scenery follows the gesture horizontally and vertically.
 - With the canvas focused, use ZQSD/WASD or arrow keys to move. The wheel moves forwards/backwards. On touch screens, use the poster arrows or selection list to move between viewing positions.
 - Select a visible poster, use previous/next or choose a title to move in front of it. “Vue d’ensemble” returns to the entrance view. Reduced-motion preferences disable camera transitions.
-- Previous/next follows a continuous tour: along the first row, then back along the opposite row, looping at the entrance. Camera direction stays constant between neighbours in the same row; crossing to the opposite side happens only at row ends. The title selector and position counter use this same tour order, including after selecting a poster directly or opening a deep link.
+- Previous/next follows the hanging groups and floor islands. Viewpoints adapt to each image and the canvas aspect ratio; animated transitions go around the panel footprints. The title selector and counter use this same tour order, including after selecting a poster directly or opening a deep link.
 - “Lire l’affiche” opens the existing 2D detail viewer for the same public ID. Direct `halle.html#poster=<id>` links are supported.
 
-Posters are simple planes with neutral backs, placed automatically in two rows from the current catalogue. Positions and sizes adapt to the number of posters. Placement is intentionally provisional; no student-specific coordinates or final exhibition arrangement are encoded. Poster materials are unlit and excluded from scene tone mapping to preserve their colours.
+Posters are planes with neutral backs, arranged in surveyed hanging zones: wall groups at different heights, suspended pairs, and five floor islands at 45 degrees. At least one third of the catalogue uses floor bases; every contribution keeps the same image height. Floor and suspended panel footprints constrain walking and guided camera paths. Poster materials remain unlit and excluded from tone mapping. The entrance opening has a separate local painted-metal block with metric cubic UVs. See [the spatial survey and hanging plan](hall_hanging.md) for measurements, previews, material provenance and verification.
 
 Movement is clamped to the main floor rectangle. This version does not provide per-object collision, stairs or a walkable mezzanine. The garage is assembled from the purchased meshes; it is not a reconstruction of every prop or lighting condition shown in the supplier's preview.
 

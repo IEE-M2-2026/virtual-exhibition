@@ -39,6 +39,10 @@ Every rebuild exports the existing `res/event_poster/event-poster.png` to `docs/
 
 To update the composition itself after adding posters, first run `.venv/bin/python tools/prepare_event_poster.py`, then `./tools/rebuild.sh`. The normal rebuild deliberately exports the existing composition rather than rearranging it. See [collective poster generation](event_poster.md).
 
+## Entrance block textures
+
+The rebuild also runs `tools/prepare_entrance.py`, then validates its three packed maps. Original ambientCG PaintedMetal006 maps stay under `res/materials/painted-metal006/`; optimized, hashed runtime assets are exported to `docs/models/entrance/`. No texture is fetched from a third-party host during the visit. See [the hanging and entrance documentation](hall_hanging.md).
+
 ## Rebuild the architecture too
 
 An ordinary poster update reuses and validates the existing 3D assets: poster panels load the shared catalogue at runtime, and posters are excluded from the reflection probe. There is no reason to repeat the Blender bake for a new PDF.

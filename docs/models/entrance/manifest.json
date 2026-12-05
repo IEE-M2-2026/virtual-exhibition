@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source": "https://ambientcg.com/view?id=PaintedMetal006",
+  "license": "CC0-1.0",
+  "position": [
+    -20.1,
+    2.3,
+    0
+  ],
+  "size": [
+    0.4,
+    4.2,
+    5.7
+  ],
+  "tile_metres": 2,
+  "textures": {
+    "albedo": {
+      "src": "./models/entrance/albedo.webp",
+      "sha256": "ed1289fd5df02965a4ad472fe70633711dbe57cdc103eb74232b0a49fbd23430",
+      "bytes": 336112
+    },
+    "normal": {
+      "src": "./models/entrance/normal.webp",
+      "sha256": "989ec4be8621bb93132075a83f553f4466187868e2b07eea41bf7867f4f7ff1b",
+      "bytes": 502240
+    },
+    "surface": {
+      "src": "./models/entrance/surface.webp",
+      "sha256": "7f4c7dee3f011b48e41d2e5c32dd071f7ed031a0f9d52cfdb5a2cfb9e3c658c2",
+      "bytes": 454380
+    }
+  }
+}

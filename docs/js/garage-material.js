@@ -1,4 +1,6 @@
 import * as THREE from 'three';
+import { createFloorPanelUniforms, setFloorPanels, floorPanelGLSL } from './floor-occlusion.js';
+export { setFloorPanels as setGarageFloorPanels };
 
 /** Shared garage shader: colour/normal/RM on UV0, assembled AO on UV1. */
 export function createGarageMaterial({ floor = {}, roughness = {} } = {}) {
@@ -8,6 +10,7 @@ export function createGarageMaterial({ floor = {}, roughness = {} } = {}) {
     side: THREE.DoubleSide, aoMapIntensity: 1,
   });
   const probe = {
+    ...createFloorPanelUniforms(),
     garageProbePosition: { value: new THREE.Vector3() },
     garageBoxMin: { value: new THREE.Vector3() },
     garageBoxMax: { value: new THREE.Vector3() },
@@ -26,13 +29,16 @@ export function createGarageMaterial({ floor = {}, roughness = {} } = {}) {
     shader.vertexShader = shader.vertexShader.replace('#include <common>', `
       #include <common>
       varying vec3 vGarageWorldPosition;
+      varying vec3 vGarageWorldNormal;
     `).replace('#include <worldpos_vertex>', `
       #include <worldpos_vertex>
       vGarageWorldPosition = (modelMatrix * vec4(transformed, 1.0)).xyz;
+      vGarageWorldNormal = transformDirectionByInverseViewMatrix(transformedNormal, viewMatrix);
     `);
     shader.fragmentShader = shader.fragmentShader.replace('#include <common>', `
       #include <common>
       varying vec3 vGarageWorldPosition;
+      varying vec3 vGarageWorldNormal;
       uniform vec3 garageProbePosition;
       uniform vec3 garageBoxMin;
       uniform vec3 garageBoxMax;
@@ -61,17 +67,20 @@ export function createGarageMaterial({ floor = {}, roughness = {} } = {}) {
         float distance = max(0.0, min(min(distances.x, distances.y), distances.z));
         return origin + direction * distance - garageProbePosition;
       }
+      ${floorPanelGLSL}
     `);
     const reflectionLine = 'reflectVec = transformDirectionByInverseViewMatrix( reflectVec, viewMatrix );';
-    if (!THREE.ShaderChunk.envmap_physical_pars_fragment.includes(reflectionLine)) {
+    const reflectionReturn = 'return envMapColor.rgb * envMapIntensity;';
+    if (!THREE.ShaderChunk.envmap_physical_pars_fragment.includes(reflectionLine) || !THREE.ShaderChunk.envmap_physical_pars_fragment.includes(reflectionReturn)) {
       throw new Error('Garage box projection requires the pinned Three.js reflection chunk');
     }
     shader.fragmentShader = shader.fragmentShader.replace('#include <envmap_physical_pars_fragment>',
       THREE.ShaderChunk.envmap_physical_pars_fragment.replace(reflectionLine, `${reflectionLine}
+        float garagePanelVisibility = garagePanelReflectionVisibility(reflectVec, roughness);
         #ifdef GARAGE_BOX_PROJECTION
           reflectVec = normalize(garageBoxDirection(reflectVec));
         #endif
-      `));
+      `).replace(reflectionReturn, 'return envMapColor.rgb * envMapIntensity * garagePanelVisibility;'));
     // Only the normal-detail adjustment is floor-specific. Roughness contrast
     // uses the original shared map across the entire building.
     shader.fragmentShader = shader.fragmentShader.replace('#include <normal_fragment_begin>', `
@@ -79,6 +88,15 @@ export function createGarageMaterial({ floor = {}, roughness = {} } = {}) {
       float garageFloorMask = garageGroundMask(transformDirectionByInverseViewMatrix(normal, viewMatrix));
     `).replace('#include <normal_fragment_maps>', THREE.ShaderChunk.normal_fragment_maps.replace(
       'mapN.xy *= normalScale;', 'mapN.xy *= normalScale * mix(1.0, garageFloorNormalScale, garageFloorMask);'));
+    shader.fragmentShader = shader.fragmentShader.replace('#include <aomap_fragment>', `
+      #include <aomap_fragment>
+      float garageContactAO = garagePanelContactAO();
+      reflectedLight.indirectDiffuse *= garageContactAO;
+      #ifdef USE_ENVMAP
+        reflectedLight.indirectSpecular *= computeSpecularOcclusion(
+          saturate(dot(geometryNormal, geometryViewDir)), garageContactAO, material.roughness);
+      #endif
+    `);
     const roughnessChunk = '#include <roughnessmap_fragment>';
     const metalnessChunk = '#include <metalnessmap_fragment>';
     if (!shader.fragmentShader.includes(roughnessChunk) || !shader.fragmentShader.includes(metalnessChunk)) {
@@ -102,7 +120,7 @@ export function createGarageMaterial({ floor = {}, roughness = {} } = {}) {
       #endif
     `);
   };
-  material.customProgramCacheKey = () => 'garage-shared-rm-ao-box-probe-contrast-v4';
+  material.customProgramCacheKey = () => 'garage-shared-pbr-floor-occlusion-v5-' + (material.defines?.GARAGE_FLOOR_PANEL_COUNT || 0);
   return material;
 }
 
