@@ -78,6 +78,27 @@ try {
   await expect(neutralAO.locator('#hall-stage')).toHaveAttribute('data-state', 'complete', { timeout: 45000 });
   await neutralAO.screenshot({ path: join(artifacts, 'overview-without-ao.png'), fullPage: true });
   await neutralAO.close();
+  // Real wheel events must preserve elevated framing when approaching/receding.
+  const highest = stats.hanging.reduce((best, item, index, items) => item.view[1] > items[best].view[1] ? index : best, 0);
+  assert(stats.hanging[highest].view[1] > 3, 'Exercise an elevated poster viewpoint');
+  for (const index of [highest, 0]) {
+    await page.locator('#hall-select').selectOption(String(index));
+    await page.locator('#hall-canvas').hover();
+    for (const delta of [-80, 80]) {
+      const beforeWheel = await diagnostic();
+      await page.mouse.wheel(0, delta);
+      await expect.poll(async () => {
+        const afterWheel = await diagnostic();
+        return Math.hypot(afterWheel.camera[0] - beforeWheel.camera[0], afterWheel.camera[2] - beforeWheel.camera[2]);
+      }).toBeGreaterThan(.1);
+      const afterWheel = await diagnostic();
+      assert.equal(afterWheel.camera[1], beforeWheel.camera[1], `Wheel preserves height for poster ${index}, delta ${delta}`);
+      assert.deepEqual(afterWheel.viewAngles, beforeWheel.viewAngles, 'Wheel preserves viewing direction');
+      assert.equal(afterWheel.selected, index, 'Wheel keeps the selected contribution');
+      assert(movementClear(afterWheel.camera, afterWheel.camera, hangingObstacles(stats.hanging)), 'Wheel respects panel footprints');
+    }
+  }
+  await page.locator('#hall-overview').click();
   // Dragging right/down grabs the scene in that direction on both axes.
   const dragStart = await diagnostic();
   const canvasBounds = await page.locator('#hall-canvas').boundingBox();

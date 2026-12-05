@@ -44,7 +44,7 @@ Ces deux déplacements conservent les identifiants et les dimensions des œuvres
 
 Le parcours suit les groupes et les îlots. Le cadrage s’adapte à la hauteur, au format et au ratio du canvas, y compris au redimensionnement de la fenêtre. Les liens directs par identifiant public, le sélecteur, les boutons précédent/suivant et la lecture à plat sont conservés.
 
-Les transitions animées empruntent un chemin qui contourne les empreintes des panneaux sur socles et des suspensions. Un graphe de visibilité fournit des détours courts ; la caméra utilise toujours la rotation la plus courte. Les préférences de réduction des animations conservent les déplacements immédiats. La marche libre tient également compte des empreintes, permet de glisser le long d’un obstacle et ramène la caméra à hauteur de visiteur.
+Les transitions animées empruntent un chemin qui contourne les empreintes des panneaux sur socles et des suspensions. Un graphe de visibilité fournit des détours courts ; la caméra utilise toujours la rotation la plus courte. Les préférences de réduction des animations conservent les déplacements immédiats. La marche au clavier tient également compte des empreintes, permet de glisser le long d’un obstacle et ramène la caméra à hauteur de visiteur. La molette conserve la hauteur courante de la caméra pour avancer et reculer devant les affiches hautes ; les limites de déplacement et les collisions restent actives.
 
 Le diagnostic de développement contrôle neuf points par affiche : bords dans le cadre et absence d’intersection avec le bâtiment, le bloc d’entrée ou les autres panneaux. Ces calculs ne s’exécutent pas dans la boucle de rendu normale.
 

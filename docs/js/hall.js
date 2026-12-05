@@ -313,9 +313,9 @@ function syncHash() {
 }
 
 
-function walk(forward, sideways) {
+function walk(forward, sideways, eyeY = manifest.floor_y + 1.7) {
   transition = null;
-  camera.position.y = manifest.floor_y + 1.7;
+  camera.position.y = eyeY;
   const from = camera.position.toArray();
   const to = [THREE.MathUtils.clamp(from[0] - Math.sin(yaw) * forward + Math.cos(yaw) * sideways, ...manifest.walk_bounds.x), from[1],
     THREE.MathUtils.clamp(from[2] - Math.cos(yaw) * forward - Math.sin(yaw) * sideways, ...manifest.walk_bounds.z)];
@@ -369,7 +369,7 @@ function bindControls() {
   canvas.addEventListener('wheel', (event) => {
     if (!ready) return;
     event.preventDefault();
-    walk(THREE.MathUtils.clamp(-event.deltaY * 0.006, -1.5, 1.5), 0);
+    walk(THREE.MathUtils.clamp(-event.deltaY * 0.006, -1.5, 1.5), 0, camera.position.y);
   }, { passive: false });
   document.querySelector('#hall-overview').addEventListener('click', () => goToPoster(-1));
   document.querySelector('#hall-next').addEventListener('click', () => stepPoster(1));
