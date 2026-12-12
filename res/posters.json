@@ -27,6 +27,7 @@
   {
     "filename": "Affiche Le Canard Sauvage_Emma Crouzet-Melis.pdf",
     "title": "Le Canard Sauvage",
+    "author": "Henrik Ibsen",
     "delivery_id": "P03",
     "student_ids": [
       "S10"
@@ -39,6 +40,7 @@
   {
     "filename": "Affiche Une Maison de Poupée - ARRONDEAU Zelie.png",
     "title": "Une Maison de Poupée",
+    "author": "Henrik Ibsen",
     "delivery_id": "P04",
     "student_ids": [
       "S02"
@@ -162,6 +164,7 @@
   {
     "filename": "Raisins de la colère V3 - Swanny Mayet.png",
     "title": "Les raisins de la colère",
+    "author": "John Steinbeck",
     "delivery_id": "P13",
     "student_ids": [
       "S24"
@@ -174,6 +177,7 @@
   {
     "filename": "Augier Juliette Scenes From a Marriage V2.pdf",
     "title": "Scenes from a marriage",
+    "author": "Ingmar Bergman",
     "delivery_id": "P14",
     "student_ids": [
       "S03"
@@ -340,6 +344,7 @@
   {
     "filename": "JadeMounier V2.jpg",
     "title": "La Mouche",
+    "author": "George Langelaan",
     "delivery_id": "P26",
     "student_ids": [
       "S26"

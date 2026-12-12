@@ -103,28 +103,29 @@
       }
     },
     {
-      "id": "le-canard-sauvage-485451",
+      "id": "le-canard-sauvage-henrik-ibsen-485451",
       "metadata": {
-        "title": "Le Canard Sauvage"
+        "title": "Le Canard Sauvage",
+        "author": "Henrik Ibsen"
       },
       "source_sha256": "485451a464fc6b06bdfc09df6ab3c7e31e99d3d51242f7a63ba5c178e7bee0e8",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/le-canard-sauvage-485451.jpg",
+          "src": "./posters/thumbnail/le-canard-sauvage-henrik-ibsen-485451.jpg",
           "width": 362,
           "height": 512,
           "bytes": 58935,
           "sha256": "da3b52b0776f07d949f7158fba1b5b36be2e7a6270d632ae59018bee052af349"
         },
         "texture": {
-          "src": "./posters/texture/le-canard-sauvage-485451.jpg",
+          "src": "./posters/texture/le-canard-sauvage-henrik-ibsen-485451.jpg",
           "width": 1448,
           "height": 2048,
           "bytes": 452784,
           "sha256": "4b248a89502c8d70ea8a279ad3a9b4f1ab6de38d866ec1660df02e6ed83a45a3"
         },
         "detail": {
-          "src": "./posters/detail/le-canard-sauvage-485451.jpg",
+          "src": "./posters/detail/le-canard-sauvage-henrik-ibsen-485451.jpg",
           "width": 2897,
           "height": 4096,
           "bytes": 1228161,
@@ -132,7 +133,7 @@
         },
         "instagram": [
           {
-            "src": "./posters/instagram/le-canard-sauvage-485451-01.jpg",
+            "src": "./posters/instagram/le-canard-sauvage-henrik-ibsen-485451-01.jpg",
             "width": 1639,
             "height": 2048,
             "bytes": 481775,
@@ -145,28 +146,29 @@
       }
     },
     {
-      "id": "une-maison-de-poupee-270f03",
+      "id": "une-maison-de-poupee-henrik-ibsen-270f03",
       "metadata": {
-        "title": "Une Maison de Poupée"
+        "title": "Une Maison de Poupée",
+        "author": "Henrik Ibsen"
       },
       "source_sha256": "270f03bcdb807a068fdfbc5197d5f086fcca402fc2d9cfea345be9b14c3aaa68",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/une-maison-de-poupee-270f03.jpg",
+          "src": "./posters/thumbnail/une-maison-de-poupee-henrik-ibsen-270f03.jpg",
           "width": 362,
           "height": 512,
           "bytes": 80612,
           "sha256": "79b5d29257a4c39995ce7b4d3bd6a605a4515cf82af904fb952e2acd46994ecd"
         },
         "texture": {
-          "src": "./posters/texture/une-maison-de-poupee-270f03.jpg",
+          "src": "./posters/texture/une-maison-de-poupee-henrik-ibsen-270f03.jpg",
           "width": 1448,
           "height": 2048,
           "bytes": 607558,
           "sha256": "3028ef0bce3a89df36c5b95ed0443a690af2206a099ed63d9912ffceb13716cf"
         },
         "detail": {
-          "src": "./posters/detail/une-maison-de-poupee-270f03.jpg",
+          "src": "./posters/detail/une-maison-de-poupee-henrik-ibsen-270f03.jpg",
           "width": 1587,
           "height": 2245,
           "bytes": 690755,
@@ -174,7 +176,7 @@
         },
         "instagram": [
           {
-            "src": "./posters/instagram/une-maison-de-poupee-270f03-01.jpg",
+            "src": "./posters/instagram/une-maison-de-poupee-henrik-ibsen-270f03-01.jpg",
             "width": 1639,
             "height": 2048,
             "bytes": 913786,
@@ -538,28 +540,29 @@
       }
     },
     {
-      "id": "les-raisins-de-la-colere-8d1f8c",
+      "id": "les-raisins-de-la-colere-john-steinbeck-8d1f8c",
       "metadata": {
-        "title": "Les raisins de la colère"
+        "title": "Les raisins de la colère",
+        "author": "John Steinbeck"
       },
       "source_sha256": "8d1f8c4d7d8fff9c6346d711a11a1afe8e9cf5bba29e21f0ee5a35dd8b5a563f",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/les-raisins-de-la-colere-8d1f8c.jpg",
+          "src": "./posters/thumbnail/les-raisins-de-la-colere-john-steinbeck-8d1f8c.jpg",
           "width": 362,
           "height": 512,
           "bytes": 54377,
           "sha256": "25d4b05a8eb1730f3eecad1d52a95db40750c4fefd5d0df249f2ed3a73dcb527"
         },
         "texture": {
-          "src": "./posters/texture/les-raisins-de-la-colere-8d1f8c.jpg",
+          "src": "./posters/texture/les-raisins-de-la-colere-john-steinbeck-8d1f8c.jpg",
           "width": 1448,
           "height": 2048,
           "bytes": 469192,
           "sha256": "44f2de2c62dacbb13ff68a5528a6d14078f525ab02c6ead705e48fa0a913cc2d"
         },
         "detail": {
-          "src": "./posters/detail/les-raisins-de-la-colere-8d1f8c.jpg",
+          "src": "./posters/detail/les-raisins-de-la-colere-john-steinbeck-8d1f8c.jpg",
           "width": 2481,
           "height": 3508,
           "bytes": 1174181,
@@ -567,7 +570,7 @@
         },
         "instagram": [
           {
-            "src": "./posters/instagram/les-raisins-de-la-colere-8d1f8c-01.jpg",
+            "src": "./posters/instagram/les-raisins-de-la-colere-john-steinbeck-8d1f8c-01.jpg",
             "width": 1080,
             "height": 1350,
             "bytes": 289066,
@@ -580,28 +583,29 @@
       }
     },
     {
-      "id": "scenes-from-a-marriage-caf680",
+      "id": "scenes-from-a-marriage-ingmar-bergman-caf680",
       "metadata": {
-        "title": "Scenes from a marriage"
+        "title": "Scenes from a marriage",
+        "author": "Ingmar Bergman"
       },
       "source_sha256": "caf680400e4188840ccc56ade9d38e7d3dbf9efc87f192ab48f42a2dcd54f00b",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/scenes-from-a-marriage-caf680.jpg",
+          "src": "./posters/thumbnail/scenes-from-a-marriage-ingmar-bergman-caf680.jpg",
           "width": 362,
           "height": 512,
           "bytes": 85828,
           "sha256": "1fe70892643c84fa9ab14c4c2fe7ec1d43e6c5e53d1ed7be6434066e0a9d5f36"
         },
         "texture": {
-          "src": "./posters/texture/scenes-from-a-marriage-caf680.jpg",
+          "src": "./posters/texture/scenes-from-a-marriage-ingmar-bergman-caf680.jpg",
           "width": 1448,
           "height": 2048,
           "bytes": 909394,
           "sha256": "f8c3adeaea18095abeb1b40fd5d6794199c03090b9c70b6a95cbdbe5dc03e728"
         },
         "detail": {
-          "src": "./posters/detail/scenes-from-a-marriage-caf680.jpg",
+          "src": "./posters/detail/scenes-from-a-marriage-ingmar-bergman-caf680.jpg",
           "width": 2897,
           "height": 4096,
           "bytes": 3046136,
@@ -609,7 +613,7 @@
         },
         "instagram": [
           {
-            "src": "./posters/instagram/scenes-from-a-marriage-caf680-01.jpg",
+            "src": "./posters/instagram/scenes-from-a-marriage-ingmar-bergman-caf680-01.jpg",
             "width": 1639,
             "height": 2048,
             "bytes": 1079220,
@@ -1134,28 +1138,29 @@
       }
     },
     {
-      "id": "la-mouche-a1abb7",
+      "id": "la-mouche-george-langelaan-a1abb7",
       "metadata": {
-        "title": "La Mouche"
+        "title": "La Mouche",
+        "author": "George Langelaan"
       },
       "source_sha256": "a1abb742fdadfc52bf6610321862451c7612ca45a961e83b752cbde25b34fcdc",
       "images": {
         "thumbnail": {
-          "src": "./posters/thumbnail/la-mouche-a1abb7.jpg",
+          "src": "./posters/thumbnail/la-mouche-george-langelaan-a1abb7.jpg",
           "width": 362,
           "height": 512,
           "bytes": 34479,
           "sha256": "6e0b29f00306b4e2fdddc5bf1295623b0e2a8b402c424713d048d7c685e0a084"
         },
         "texture": {
-          "src": "./posters/texture/la-mouche-a1abb7.jpg",
+          "src": "./posters/texture/la-mouche-george-langelaan-a1abb7.jpg",
           "width": 1414,
           "height": 2000,
           "bytes": 279111,
           "sha256": "a6c8f967f298500f8cdf91146a17b48b3b41b4c4c5ece64928908fecd66c2a1e"
         },
         "detail": {
-          "src": "./posters/detail/la-mouche-a1abb7.jpg",
+          "src": "./posters/detail/la-mouche-george-langelaan-a1abb7.jpg",
           "width": 1414,
           "height": 2000,
           "bytes": 279111,
@@ -1163,7 +1168,7 @@
         },
         "instagram": [
           {
-            "src": "./posters/instagram/la-mouche-a1abb7-01.jpg",
+            "src": "./posters/instagram/la-mouche-george-langelaan-a1abb7-01.jpg",
             "width": 1080,
             "height": 1350,
             "bytes": 200360,
