@@ -1,0 +1,1443 @@
+{
+  "schema_version": 2,
+  "generator": {
+    "encoder": "mozjpeg",
+    "encoder_version": "mozjpeg version 4.1.5 (build 20231012)",
+    "pillow_version": "13.0.0",
+    "pypdfium2_version": "5.14.0",
+    "quality": 88,
+    "subsampling": "4:4:4",
+    "progressive": true,
+    "color_space": "sRGB",
+    "background": "#ffffff",
+    "max_edges": {
+      "thumbnail": 512,
+      "texture": 2048,
+      "detail": 4096
+    }
+  },
+  "posters": [
+    {
+      "id": "le-misanthrope-moliere-aaf657",
+      "metadata": {
+        "title": "Le misanthrope",
+        "author": "Molière"
+      },
+      "source_sha256": "aaf657463a50687adb2a9395e978f16abd111aa34efef7a2c5a444c58b68acfb",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/le-misanthrope-moliere-aaf657.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 47684,
+          "sha256": "fc04c5736797220dc010abf90d649bb642efb0b197afc47cb888870dc84dcb7b"
+        },
+        "texture": {
+          "src": "./posters/texture/le-misanthrope-moliere-aaf657.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 265510,
+          "sha256": "8a6f9c16e95ab9c8b1578418ab0a8c483e01d50f7bfe7f4db53989fc353cc159"
+        },
+        "detail": {
+          "src": "./posters/detail/le-misanthrope-moliere-aaf657.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 572142,
+          "sha256": "9ee1bd7a72895e547fdfa69eaa581bf3c3482f8b620838cb6055b85caa32daa7"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/le-misanthrope-moliere-aaf657-01.jpg",
+            "width": 1449,
+            "height": 2048,
+            "bytes": 259629,
+            "sha256": "dd01c01711d8813093d02296fb27bd68e39ce81c23d62f0a7211076b6cf26ccc"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "un-desir-nomme-tramway-c7f1cc",
+      "metadata": {
+        "title": "Un désir nommé tramway"
+      },
+      "source_sha256": "c7f1cc58c345d97a6ebae413e5b11d31fc16a5a397abb954b26992094baec847",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/un-desir-nomme-tramway-c7f1cc.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 90747,
+          "sha256": "7a19987b2881ee55511a3f8193900427d11330ba674e47313ea25004bd5b5475"
+        },
+        "texture": {
+          "src": "./posters/texture/un-desir-nomme-tramway-c7f1cc.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 729529,
+          "sha256": "06b52c32ea82b0711ed517e70819851a7815c2b6bffc69c178a47df6a3b16222"
+        },
+        "detail": {
+          "src": "./posters/detail/un-desir-nomme-tramway-c7f1cc.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1929589,
+          "sha256": "6ef001719b492bef075beb4f5a50457c9287b1184b18ab400382d79a06d88f71"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/un-desir-nomme-tramway-c7f1cc-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 737273,
+            "sha256": "70908e560ac27b0378d0872c6aa2d65a0bd41bc1ba043634048a052000fa04fc"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "le-canard-sauvage-485451",
+      "metadata": {
+        "title": "Le Canard Sauvage"
+      },
+      "source_sha256": "485451a464fc6b06bdfc09df6ab3c7e31e99d3d51242f7a63ba5c178e7bee0e8",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/le-canard-sauvage-485451.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 58935,
+          "sha256": "da3b52b0776f07d949f7158fba1b5b36be2e7a6270d632ae59018bee052af349"
+        },
+        "texture": {
+          "src": "./posters/texture/le-canard-sauvage-485451.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 452784,
+          "sha256": "4b248a89502c8d70ea8a279ad3a9b4f1ab6de38d866ec1660df02e6ed83a45a3"
+        },
+        "detail": {
+          "src": "./posters/detail/le-canard-sauvage-485451.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1228161,
+          "sha256": "24f32eeab55a24db248f98b0294833c970e79c8dcd45b9fe9afd802d17513514"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/le-canard-sauvage-485451-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 481775,
+            "sha256": "e3b621b4e2975fa76c47cf811eb33817183c0ba05a799bfd4db6bc1a00633b44"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "une-maison-de-poupee-270f03",
+      "metadata": {
+        "title": "Une Maison de Poupée"
+      },
+      "source_sha256": "270f03bcdb807a068fdfbc5197d5f086fcca402fc2d9cfea345be9b14c3aaa68",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/une-maison-de-poupee-270f03.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 80612,
+          "sha256": "79b5d29257a4c39995ce7b4d3bd6a605a4515cf82af904fb952e2acd46994ecd"
+        },
+        "texture": {
+          "src": "./posters/texture/une-maison-de-poupee-270f03.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 607558,
+          "sha256": "3028ef0bce3a89df36c5b95ed0443a690af2206a099ed63d9912ffceb13716cf"
+        },
+        "detail": {
+          "src": "./posters/detail/une-maison-de-poupee-270f03.jpg",
+          "width": 1587,
+          "height": 2245,
+          "bytes": 690755,
+          "sha256": "78d81fbc6095ad9d2c0dca4c9a4b8ec904c7eea2a2d3becade4182c16725e049"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/une-maison-de-poupee-270f03-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 913786,
+            "sha256": "f3f200729d3add6f21d1c0201ed9b57baee88ae778940c995b70a141e9cd817a"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "incendies-wajdi-mouawad-ded4ec",
+      "metadata": {
+        "title": "Incendies",
+        "author": "Wajdi Mouawad",
+        "premiere_year": 2003
+      },
+      "source_sha256": "ded4ec43a8c6f0455845d731a935ae3ef561f1e3da2fbd104733171e300bfa8b",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/incendies-wajdi-mouawad-ded4ec.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 25921,
+          "sha256": "13426f6d30dc6ad773e19fe91f76431e16c1839103aac85e6fec60f44ead76ca"
+        },
+        "texture": {
+          "src": "./posters/texture/incendies-wajdi-mouawad-ded4ec.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 190965,
+          "sha256": "168b26cf252cf2193e98b4116ab8cd799c0d1a5d1c459a1acbde535e4f414495"
+        },
+        "detail": {
+          "src": "./posters/detail/incendies-wajdi-mouawad-ded4ec.jpg",
+          "width": 2896,
+          "height": 4096,
+          "bytes": 622607,
+          "sha256": "4fa05d2a9c0c287e4ea905aaac520a6678c628f509c7dcb201145457f0191bbc"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/incendies-wajdi-mouawad-ded4ec-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 121429,
+            "sha256": "940d691d4ee8a2352945225e180e439570369a682f575b8891cc74981e7f7aac"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "le-dieu-du-carnage-yasmina-reza-da697f",
+      "metadata": {
+        "title": "Le Dieu du carnage",
+        "author": "Yasmina Reza",
+        "premiere_year": 2006
+      },
+      "source_sha256": "da697f39799c838f346cfe57d1d804a565d3376cb6ebbf1723a0330cd446bd4d",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/le-dieu-du-carnage-yasmina-reza-da697f.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 71903,
+          "sha256": "120d3c0d7865f786cd789eae235cee068ba7c06564d6e82ef2123e1ad73ae9bd"
+        },
+        "texture": {
+          "src": "./posters/texture/le-dieu-du-carnage-yasmina-reza-da697f.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 430235,
+          "sha256": "0bb6c38cf9e0ab5b433d111fc3dd509cde61ac011630d61c6f81c97988f1f125"
+        },
+        "detail": {
+          "src": "./posters/detail/le-dieu-du-carnage-yasmina-reza-da697f.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 933066,
+          "sha256": "e7b051b915002e4d1c66493822c3a89ecbbd80d76d5f5479b9c9f47d10ebe146"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/le-dieu-du-carnage-yasmina-reza-da697f-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 278709,
+            "sha256": "1ba41ed2b0ebc7bb98ec57a93fbd449cda4fc5e5207c76eafd3c11959e7a3040"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "oh-les-beaux-jours-samuel-beckett-ad8674",
+      "metadata": {
+        "title": "Oh les beaux jours",
+        "author": "Samuel Beckett",
+        "premiere_year": 1961
+      },
+      "source_sha256": "ad867447c585929405acb3604b8f9f8bf1663bc9b0537074e252b7be5d5a6562",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/oh-les-beaux-jours-samuel-beckett-ad8674.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 63426,
+          "sha256": "5670e6e6e8567fe41134a06e9dfeff1d6788fe5db20bb3f9f0348158bda55763"
+        },
+        "texture": {
+          "src": "./posters/texture/oh-les-beaux-jours-samuel-beckett-ad8674.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 665080,
+          "sha256": "f520beedf18ab48cb81850c62716ab062289ef12af2d6fd352b1aab96dcdfe0b"
+        },
+        "detail": {
+          "src": "./posters/detail/oh-les-beaux-jours-samuel-beckett-ad8674.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1877567,
+          "sha256": "4b1addfe31fcc8c4c8c79c354203f71e147d8b786c2f091c5432099df50ae9a2"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/oh-les-beaux-jours-samuel-beckett-ad8674-01.jpg",
+            "width": 1638,
+            "height": 2048,
+            "bytes": 633093,
+            "sha256": "40af6d1e5d6ee617aad915ca989223d3a576a2feef1e7b68085fb20f5da1aaa7"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "dom-juan-moliere-0cbebb",
+      "metadata": {
+        "title": "Dom Juan",
+        "author": "Molière",
+        "premiere_year": 1665
+      },
+      "source_sha256": "0cbebbf2cd6038d027e73426614ab26fe4839d7cc85d150d470e42bb80db98a8",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/dom-juan-moliere-0cbebb.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 64160,
+          "sha256": "5379fbe693c2cb160523d163d1991a7f60ca259ce478efe5a3dc3c6c0aad8e70"
+        },
+        "texture": {
+          "src": "./posters/texture/dom-juan-moliere-0cbebb.jpg",
+          "width": 1447,
+          "height": 2048,
+          "bytes": 512439,
+          "sha256": "d3ce59fce76fcf17004bc8cfbef811d0b3ff8ebecb8d8d6e37dba638d88db68e"
+        },
+        "detail": {
+          "src": "./posters/detail/dom-juan-moliere-0cbebb.jpg",
+          "width": 2895,
+          "height": 4096,
+          "bytes": 1319614,
+          "sha256": "83c3d2495221b59e07b00cb267ac4e4bf2a5bbc8bbce5724e111b12e91df2558"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/dom-juan-moliere-0cbebb-01.jpg",
+            "width": 1448,
+            "height": 2048,
+            "bytes": 422808,
+            "sha256": "f73a6eb4b6ee4b57386fb479edae3acb402d88aa8887af89f42fcb4ca84b1291"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "top-girls-caryl-churchill-d9a27c",
+      "metadata": {
+        "title": "Top Girls",
+        "author": "Caryl Churchill",
+        "premiere_year": 1982
+      },
+      "source_sha256": "d9a27caf2a671fbda47f516a07b777b3b11b4927306f87a85e46ab8ce1b48f5a",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/top-girls-caryl-churchill-d9a27c.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 41552,
+          "sha256": "7d6d4afd29a02b052f0108f78b7b04c6273731dc5f9b309a8b3db6639f8ffb02"
+        },
+        "texture": {
+          "src": "./posters/texture/top-girls-caryl-churchill-d9a27c.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 365613,
+          "sha256": "8edcde9256400b93303b8c2c6afe6908ccadc44d147b6702a98ba515bae84a6c"
+        },
+        "detail": {
+          "src": "./posters/detail/top-girls-caryl-churchill-d9a27c.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 937532,
+          "sha256": "a8eb8b5799a537507d4ad8e0bd1894304376d0380eaaafe215d4e08847b4c5b0"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/top-girls-caryl-churchill-d9a27c-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 208145,
+            "sha256": "5a4868607e01b189a5a29c434a9f0f26c80095d9d02ea0b1d771c8bb05f60316"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "rhinoceros-eugene-ionesco-6b569c",
+      "metadata": {
+        "title": "Rhinocéros",
+        "author": "Eugène Ionesco",
+        "premiere_year": 1959
+      },
+      "source_sha256": "6b569ceae417d643b31d3b8f6d6770c8598b92f065e91521c3bdf65daed4acda",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/rhinoceros-eugene-ionesco-6b569c.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 53827,
+          "sha256": "b0b90a9b4bca9ffdf6ccfa21520d1abf3e25b89a15070d2d5e00cf1c0525df00"
+        },
+        "texture": {
+          "src": "./posters/texture/rhinoceros-eugene-ionesco-6b569c.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 415412,
+          "sha256": "fffca366c6a5461f874732f66a38e87069d24ff3a5c4c30b8a86eeb923acc313"
+        },
+        "detail": {
+          "src": "./posters/detail/rhinoceros-eugene-ionesco-6b569c.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1133919,
+          "sha256": "6a165b66b62981ce728bfd42194c3dd957250e66a0185137daf08c1889f998c3"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/rhinoceros-eugene-ionesco-6b569c-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 233078,
+            "sha256": "50b619b5abfdce8d96de94f50e9d602d0c63add3e9c9cbcf9768349bcacbb438"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "antigone-jean-anouilh-5dc1b5",
+      "metadata": {
+        "title": "Antigone",
+        "author": "Jean Anouilh",
+        "premiere_year": 1944
+      },
+      "source_sha256": "5dc1b57c40c3382e1b0f049daedf3585c96000405b3458161d8672cb688a7126",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/antigone-jean-anouilh-5dc1b5.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 35945,
+          "sha256": "eb1094714100bc03581b25f881596a9848d2cf0a8ceaf0260016ebf63703f197"
+        },
+        "texture": {
+          "src": "./posters/texture/antigone-jean-anouilh-5dc1b5.jpg",
+          "width": 1414,
+          "height": 2000,
+          "bytes": 444705,
+          "sha256": "d2d4bc6563972f18793045ca7daafc5c0ad3a0c900066a9c6e7b6c8faf432290"
+        },
+        "detail": {
+          "src": "./posters/detail/antigone-jean-anouilh-5dc1b5.jpg",
+          "width": 1414,
+          "height": 2000,
+          "bytes": 444705,
+          "sha256": "d2d4bc6563972f18793045ca7daafc5c0ad3a0c900066a9c6e7b6c8faf432290"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/antigone-jean-anouilh-5dc1b5-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 390266,
+            "sha256": "0270fd0947eeb6f2647be32caaf18630a3082b720c52ab485aa40e4ca9951b90"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "l-orfevrerie-emma-mihalyi-316c54",
+      "metadata": {
+        "title": "L'Orfèvrerie",
+        "author": "Emma Mihalyi"
+      },
+      "source_sha256": "316c54f5c921eff7f22253515a8e59d72fd987e51d321d775857e46bc1de1f0f",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/l-orfevrerie-emma-mihalyi-316c54.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 30639,
+          "sha256": "521be88c02365fd72bdeb5683460e16b8effd910a0e3b67e893f0d9f310876ce"
+        },
+        "texture": {
+          "src": "./posters/texture/l-orfevrerie-emma-mihalyi-316c54.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 267172,
+          "sha256": "096c4d7645d4c8c08b26f1305d05fb86f8ccd8218b1fd8110ec0905d235efca6"
+        },
+        "detail": {
+          "src": "./posters/detail/l-orfevrerie-emma-mihalyi-316c54.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 737370,
+          "sha256": "219c8a0b50b32b830c6fcbb33b6bd4988b3b0477be3e569654218ccc1a7cc6f6"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/l-orfevrerie-emma-mihalyi-316c54-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 309643,
+            "sha256": "c61b1d3e794a3fb6b436ed187102d5a9ceb09a541ec4ea5c7c8ee92a78531fc8"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "les-raisins-de-la-colere-8d1f8c",
+      "metadata": {
+        "title": "Les raisins de la colère"
+      },
+      "source_sha256": "8d1f8c4d7d8fff9c6346d711a11a1afe8e9cf5bba29e21f0ee5a35dd8b5a563f",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/les-raisins-de-la-colere-8d1f8c.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 54377,
+          "sha256": "25d4b05a8eb1730f3eecad1d52a95db40750c4fefd5d0df249f2ed3a73dcb527"
+        },
+        "texture": {
+          "src": "./posters/texture/les-raisins-de-la-colere-8d1f8c.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 469192,
+          "sha256": "44f2de2c62dacbb13ff68a5528a6d14078f525ab02c6ead705e48fa0a913cc2d"
+        },
+        "detail": {
+          "src": "./posters/detail/les-raisins-de-la-colere-8d1f8c.jpg",
+          "width": 2481,
+          "height": 3508,
+          "bytes": 1174181,
+          "sha256": "a148a22a4c8b8c15a87e3c570f3d19c216da4c74c2ba0947da63f2f87bed3ee2"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/les-raisins-de-la-colere-8d1f8c-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 289066,
+            "sha256": "46eb762ae1b1425e50911739c39c50d12ce4bc179fb0e3df67ecb69f5a40b356"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "scenes-from-a-marriage-caf680",
+      "metadata": {
+        "title": "Scenes from a marriage"
+      },
+      "source_sha256": "caf680400e4188840ccc56ade9d38e7d3dbf9efc87f192ab48f42a2dcd54f00b",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/scenes-from-a-marriage-caf680.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 85828,
+          "sha256": "1fe70892643c84fa9ab14c4c2fe7ec1d43e6c5e53d1ed7be6434066e0a9d5f36"
+        },
+        "texture": {
+          "src": "./posters/texture/scenes-from-a-marriage-caf680.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 909394,
+          "sha256": "f8c3adeaea18095abeb1b40fd5d6794199c03090b9c70b6a95cbdbe5dc03e728"
+        },
+        "detail": {
+          "src": "./posters/detail/scenes-from-a-marriage-caf680.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 3046136,
+          "sha256": "5ce1d135b96455127bee63282f4b84598e8955dd857f67be60a277d2f7891461"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/scenes-from-a-marriage-caf680-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 1079220,
+            "sha256": "bc07cf9dcadcc9d8650e1d5e47fe5163754f7b0756e73bb865fd0e500912759a"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "papa-doit-manger-marie-ndiaye-a64596",
+      "metadata": {
+        "title": "Papa doit manger",
+        "author": "Marie NDiaye",
+        "premiere_year": 2003
+      },
+      "source_sha256": "a645969a7b7ab7113a7f10738d195a9d84b356bfc66390396acf8fef90eb3e28",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/papa-doit-manger-marie-ndiaye-a64596.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 34976,
+          "sha256": "78acf6bbc640cd6601dafd16695e62cf34be473ff528161ddeb7027d2e37357b"
+        },
+        "texture": {
+          "src": "./posters/texture/papa-doit-manger-marie-ndiaye-a64596.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 234653,
+          "sha256": "4c8ac73226b973af74eb4b5d9a7561721fb263b364550dd6302924d50ae9fe56"
+        },
+        "detail": {
+          "src": "./posters/detail/papa-doit-manger-marie-ndiaye-a64596.jpg",
+          "width": 2896,
+          "height": 4096,
+          "bytes": 549691,
+          "sha256": "1784313c7abe22e9499a60b1baf9ed0a37f55a2425a1ef0ecf56ca45adbdc5c4"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/papa-doit-manger-marie-ndiaye-a64596-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 144401,
+            "sha256": "1090b8da3afa40c30a893d37bd97a6c97946bb8fff832055333ec39ce936ef94"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "incendies-wajdi-mouawad-873f22",
+      "metadata": {
+        "title": "Incendies",
+        "author": "Wajdi Mouawad",
+        "premiere_year": 2003
+      },
+      "source_sha256": "873f22e9c14863c2af599341b58d5fa21d3e427db6d39cef07b7f05a007f66a5",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/incendies-wajdi-mouawad-873f22.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 45627,
+          "sha256": "d4d65c1606346f793d567e3da756b61b1b22c54e74a49c55bb17d92553df3a75"
+        },
+        "texture": {
+          "src": "./posters/texture/incendies-wajdi-mouawad-873f22.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 278249,
+          "sha256": "b69bcf3009e646db0e69e3e9a8f03a7d666079f27d437b7374127d62dab35f8f"
+        },
+        "detail": {
+          "src": "./posters/detail/incendies-wajdi-mouawad-873f22.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 657545,
+          "sha256": "fa95cc3031b549f35f15a672042414663152db546be124a32d835122a31f30a8"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/incendies-wajdi-mouawad-873f22-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 367334,
+            "sha256": "0ffeabb0c104e0ff0b1bca0558e32c428f15ec8fba7cad2147e06aaa0457b413"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "top-girls-caryl-churchill-c19834",
+      "metadata": {
+        "title": "Top Girls",
+        "author": "Caryl Churchill",
+        "premiere_year": 1982
+      },
+      "source_sha256": "c198341acb90e9ff9f68227c2708501989b1f93477f1742fecf9a2f2ae1d527d",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/top-girls-caryl-churchill-c19834.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 78285,
+          "sha256": "b115c8f54ef08c4d23db9e781ef6151baa74ed3487a11be8ad68111c59c2143a"
+        },
+        "texture": {
+          "src": "./posters/texture/top-girls-caryl-churchill-c19834.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 520000,
+          "sha256": "25fb90d14df7436c1ae496af0118f57f4fcbcdda41a9544768b5387a78b76427"
+        },
+        "detail": {
+          "src": "./posters/detail/top-girls-caryl-churchill-c19834.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1232753,
+          "sha256": "239b57d197b3e8cc00e16cbfcc105363f4470c610adc08022b4bb7a6729de4df"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/top-girls-caryl-churchill-c19834-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 518457,
+            "sha256": "677c161087545cb57a5aa8191ec2935df24a93a9da1e944cdda8cc06366bcbfc"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "4-48-psychose-sarah-kane-7b9b4b",
+      "metadata": {
+        "title": "4.48 Psychose",
+        "author": "Sarah Kane",
+        "premiere_year": 2000
+      },
+      "source_sha256": "7b9b4b62565f855229b92b067d8ec1660c9aabeccf251f89db1a64f4160fbdb1",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/4-48-psychose-sarah-kane-7b9b4b.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 40722,
+          "sha256": "11ba135bef3f0e4972766c80551b2c2870064423ad16acd51cc097d89cc9ef1a"
+        },
+        "texture": {
+          "src": "./posters/texture/4-48-psychose-sarah-kane-7b9b4b.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 285775,
+          "sha256": "05893443663b37e2e545174f93fd413899f01eb7659f3be0140b8221cc81f4c2"
+        },
+        "detail": {
+          "src": "./posters/detail/4-48-psychose-sarah-kane-7b9b4b.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 716626,
+          "sha256": "52478db4d69bd86d3ca93baa7e0fc1c6039310dd2666d61eb669a17947e846fb"
+        },
+        "instagram": [
+          {
+            "src": "./posters/texture/4-48-psychose-sarah-kane-7b9b4b.jpg",
+            "width": 1448,
+            "height": 2048,
+            "bytes": 285775,
+            "sha256": "05893443663b37e2e545174f93fd413899f01eb7659f3be0140b8221cc81f4c2"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": false
+      }
+    },
+    {
+      "id": "rhinoceros-eugene-ionesco-608d7b",
+      "metadata": {
+        "title": "Rhinocéros",
+        "author": "Eugène Ionesco",
+        "premiere_year": 1959
+      },
+      "source_sha256": "608d7bc8a1e4735ea31a62d8c2cd77721a7dc3a31d59d53d846d61e53cc5ff3f",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/rhinoceros-eugene-ionesco-608d7b.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 63663,
+          "sha256": "00cfed5f58c0cccec32caaf5717dc1b570d9aa3b1ec46bd54e515fd8a67c586b"
+        },
+        "texture": {
+          "src": "./posters/texture/rhinoceros-eugene-ionesco-608d7b.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 498907,
+          "sha256": "4a5844ebc753437ce578a3ed59ade981eebceda43fc6428de600eb8616fa00a2"
+        },
+        "detail": {
+          "src": "./posters/detail/rhinoceros-eugene-ionesco-608d7b.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1325062,
+          "sha256": "39f50d18062532c37ab0a8229b5f64bce4659354a2c107ece422afb63ed2e2d6"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/rhinoceros-eugene-ionesco-608d7b-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 296511,
+            "sha256": "13f164c89e0071b2721871ebc5e2b576dfdfa4b062aafc24fbd310561e3d6bf0"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "rhinoceros-eugene-ionesco-8d3f93",
+      "metadata": {
+        "title": "Rhinocéros",
+        "author": "Eugène Ionesco",
+        "premiere_year": 1959
+      },
+      "source_sha256": "8d3f93717b4f0a0ec644b34a79a33ef8b0dc107d7b93f5d77f425eb2ba113b4f",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/rhinoceros-eugene-ionesco-8d3f93.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 57325,
+          "sha256": "35c38dbe0e21141a9fa94c9c7ea7eaf887922ec90a51d3aac73495dd4faafd61"
+        },
+        "texture": {
+          "src": "./posters/texture/rhinoceros-eugene-ionesco-8d3f93.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 483838,
+          "sha256": "b0744ee5d35ac8b2c90be002b934c01e89aa83d04e3e397ec02a8fc347d9596f"
+        },
+        "detail": {
+          "src": "./posters/detail/rhinoceros-eugene-ionesco-8d3f93.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1404109,
+          "sha256": "f29ec00b991ee7a8701a2754f7c0e9c2922acb03f83db9522acec5f1f332bdec"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/rhinoceros-eugene-ionesco-8d3f93-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 501136,
+            "sha256": "33e0296cab9b979b9328ac6ee7ef44d08eec317bc8685fa2ad462343a29957fb"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "huis-clos-jean-paul-sartre-134baa",
+      "metadata": {
+        "title": "Huis clos",
+        "author": "Jean-Paul Sartre",
+        "premiere_year": 1944
+      },
+      "source_sha256": "134baa72458bbee171d979bb7d0efc5e87ab288d9620264f31ff1201d9ad9c33",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/huis-clos-jean-paul-sartre-134baa.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 55943,
+          "sha256": "d85346a0ba15bc7f7e0b77afa3508201ab4d4c68227b810eda786c47aa288965"
+        },
+        "texture": {
+          "src": "./posters/texture/huis-clos-jean-paul-sartre-134baa.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 766857,
+          "sha256": "19a1a968c4bbc2ea7de9bb0b4d1616e2f850e8ebf8d3d2d6676a84118a6fb43a"
+        },
+        "detail": {
+          "src": "./posters/detail/huis-clos-jean-paul-sartre-134baa.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 2301246,
+          "sha256": "602e367a9a58f094ba50b1640bbf63ce4624c3217fd73767ba262e67b6ca962e"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/huis-clos-jean-paul-sartre-134baa-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 863595,
+            "sha256": "1103b4bdb98630ff343fba4e2c986033d43f645a6db07075c1fff6448c3df6ea"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "dans-la-solitude-des-champs-de-coton-bernard-marie-koltes-cda4a7",
+      "metadata": {
+        "title": "Dans la solitude des champs de coton",
+        "author": "Bernard-Marie Koltès",
+        "premiere_year": 1987
+      },
+      "source_sha256": "cda4a7f38188d125b098ca7fef5f6d51812b7055e809e33012d61ac58fd25248",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/dans-la-solitude-des-champs-de-coton-bernard-marie-koltes-cda4a7.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 50569,
+          "sha256": "c1004081379cee5d4671c10e5545c2d99af9702e89577a1dc869ffb9cc08ed34"
+        },
+        "texture": {
+          "src": "./posters/texture/dans-la-solitude-des-champs-de-coton-bernard-marie-koltes-cda4a7.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 400877,
+          "sha256": "c29dd0c6b94839bb10d94a99357bf3301990b2a077e2dfd4e4e24fc6418d426e"
+        },
+        "detail": {
+          "src": "./posters/detail/dans-la-solitude-des-champs-de-coton-bernard-marie-koltes-cda4a7.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1018736,
+          "sha256": "f9d9e1fa7e8bd5c96f25eee612d34b215597a862b30308cbbbbe2ac49340d2b7"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/dans-la-solitude-des-champs-de-coton-bernard-marie-koltes-cda4a7-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 248212,
+            "sha256": "70a0ffdf842f0b0de5c4656628bb674b1de8062b095bd6fdbbbd05118bbdbeec"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "antigone-jean-anouilh-21eada",
+      "metadata": {
+        "title": "Antigone",
+        "author": "Jean Anouilh",
+        "premiere_year": 1944
+      },
+      "source_sha256": "21eada4f210fc6b2704d4170456a485bf8dc3cea63b38d2f1d78431943c1cdcd",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/antigone-jean-anouilh-21eada.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 43017,
+          "sha256": "0027d78e23bad4ee727d1142e55c2bf4238dc63cf25a0c8a0617408d5258c53e"
+        },
+        "texture": {
+          "src": "./posters/texture/antigone-jean-anouilh-21eada.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 577293,
+          "sha256": "e06ad8f357bd7810e7bd3cef47f0e978e6fd80d4b5c0bc0fd9b72adf5d03bbe6"
+        },
+        "detail": {
+          "src": "./posters/detail/antigone-jean-anouilh-21eada.jpg",
+          "width": 2896,
+          "height": 4096,
+          "bytes": 1542690,
+          "sha256": "b59dd9977bcf1840a77497ae7323f559bf30bad708cfb92739e9147ac5c26a88"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/antigone-jean-anouilh-21eada-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 253641,
+            "sha256": "b29566e25f2638b4c352805c7cee913d0df628b162c4273dd64a3e76da31b9db"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "4-48-psychose-sarah-kane-d230a9",
+      "metadata": {
+        "title": "4.48 Psychose",
+        "author": "Sarah Kane",
+        "premiere_year": 2000
+      },
+      "source_sha256": "d230a989b01522386976d8cbdd64d54dd956dea22023a7d81a565a746ee47006",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/4-48-psychose-sarah-kane-d230a9.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 50193,
+          "sha256": "5f97390f2b2ee5aa8354121f1da1e90cd60d1005c806dc8ead60b499f9b6e9b2"
+        },
+        "texture": {
+          "src": "./posters/texture/4-48-psychose-sarah-kane-d230a9.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 370542,
+          "sha256": "eacf58e00ff8bd999529eb0434284982a4eee0690b403c92616986c012ae29d8"
+        },
+        "detail": {
+          "src": "./posters/detail/4-48-psychose-sarah-kane-d230a9.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1017668,
+          "sha256": "3d7e48bec7609179615670916ac4b68c2538099050701a62ad4022ab9752bdcf"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/4-48-psychose-sarah-kane-d230a9-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 198430,
+            "sha256": "81ce8b5a20323763f0d3f30351a84b489bcfc50460f33db8aabf97be335975c8"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "noces-de-sang-federico-garcia-lorca-b0b749",
+      "metadata": {
+        "title": "Noces de sang",
+        "author": "Federico García Lorca",
+        "premiere_year": 1933
+      },
+      "source_sha256": "b0b7492a28da733cd4f5fa193ff01aa2e02ce1aef0e549ca1bd38e1ca357f802",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/noces-de-sang-federico-garcia-lorca-b0b749.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 31040,
+          "sha256": "dd651d0249135d960772c68dca5b20ab944a91d646ac7b8036991cf49d0fbdb6"
+        },
+        "texture": {
+          "src": "./posters/texture/noces-de-sang-federico-garcia-lorca-b0b749.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 236779,
+          "sha256": "3d3f8be3d412f2de1738a1d98fd65d818e69156f76fe5f94ea0224538b8ddfd8"
+        },
+        "detail": {
+          "src": "./posters/detail/noces-de-sang-federico-garcia-lorca-b0b749.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 685548,
+          "sha256": "c761458c5bad34cca88ae53a683ee43c118cf882de0faeb365d98c13b4c02a8a"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/noces-de-sang-federico-garcia-lorca-b0b749-01.jpg",
+            "width": 1638,
+            "height": 2048,
+            "bytes": 206828,
+            "sha256": "1caf3ebd4a5870f5f05f912996771310e85265ed9e40c520a99c981ab9946c80"
+          },
+          {
+            "src": "./posters/instagram/noces-de-sang-federico-garcia-lorca-b0b749-02.jpg",
+            "width": 1638,
+            "height": 2048,
+            "bytes": 170521,
+            "sha256": "d1fb8d6e993464c9ba266f66314148c10928f35da7b81f67d282cbc851966797"
+          },
+          {
+            "src": "./posters/instagram/noces-de-sang-federico-garcia-lorca-b0b749-03.jpg",
+            "width": 1638,
+            "height": 2048,
+            "bytes": 213248,
+            "sha256": "48969dd17627d66be798b1e302f52ccc39d1e1b53127c000553500f8cb9c7296"
+          },
+          {
+            "src": "./posters/instagram/noces-de-sang-federico-garcia-lorca-b0b749-04.jpg",
+            "width": 1638,
+            "height": 2048,
+            "bytes": 564454,
+            "sha256": "015b162a4175c2ceb3e2df593844b944cff36fad6ee4f3685995bd8d6149a9f3"
+          },
+          {
+            "src": "./posters/instagram/noces-de-sang-federico-garcia-lorca-b0b749-05.jpg",
+            "width": 1638,
+            "height": 2048,
+            "bytes": 278951,
+            "sha256": "47f7462af9f3adf7c069684c6eec91f55d806e434e262050c601ee3a3d4aad25"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "la-mouche-a1abb7",
+      "metadata": {
+        "title": "La Mouche"
+      },
+      "source_sha256": "a1abb742fdadfc52bf6610321862451c7612ca45a961e83b752cbde25b34fcdc",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/la-mouche-a1abb7.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 34479,
+          "sha256": "6e0b29f00306b4e2fdddc5bf1295623b0e2a8b402c424713d048d7c685e0a084"
+        },
+        "texture": {
+          "src": "./posters/texture/la-mouche-a1abb7.jpg",
+          "width": 1414,
+          "height": 2000,
+          "bytes": 279111,
+          "sha256": "a6c8f967f298500f8cdf91146a17b48b3b41b4c4c5ece64928908fecd66c2a1e"
+        },
+        "detail": {
+          "src": "./posters/detail/la-mouche-a1abb7.jpg",
+          "width": 1414,
+          "height": 2000,
+          "bytes": 279111,
+          "sha256": "a6c8f967f298500f8cdf91146a17b48b3b41b4c4c5ece64928908fecd66c2a1e"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/la-mouche-a1abb7-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 200360,
+            "sha256": "3bd55fa774c9af209300dd0c2fe0b2a0c342ae045c18d5cdc5ba04d81cec6661"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "4-48-psychose-sarah-kane-f05b8e",
+      "metadata": {
+        "title": "4.48 Psychose",
+        "author": "Sarah Kane",
+        "premiere_year": 2000
+      },
+      "source_sha256": "f05b8ec934b85849b3893871a7091522723931a2b11a81fec695a99b25c9993d",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/4-48-psychose-sarah-kane-f05b8e.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 73065,
+          "sha256": "e8185e6f2d51e33e462d3cf6fcda55c48bb6353691a0c457593689721c51fae4"
+        },
+        "texture": {
+          "src": "./posters/texture/4-48-psychose-sarah-kane-f05b8e.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 1778697,
+          "sha256": "a5c3189392cc53c2cd140d039722776ddfbbbc8f80eeb98aa2f8630d40aed794"
+        },
+        "detail": {
+          "src": "./posters/detail/4-48-psychose-sarah-kane-f05b8e.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 9503629,
+          "sha256": "a4b90e96a468b93e6cb0a04998c43cf38477a2a51cfeb3755e6b47f9fa947866"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/4-48-psychose-sarah-kane-f05b8e-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 1740817,
+            "sha256": "8ba96dd88dab6d559672f3175d9fd642ab0c03511f6289cb6f96b3fc45b56dcb"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "incendies-wajdi-mouawad-611263",
+      "metadata": {
+        "title": "Incendies",
+        "author": "Wajdi Mouawad",
+        "premiere_year": 2003
+      },
+      "source_sha256": "6112634a101ebe631db8e58a4d86b3ef622dec9428c888aa900cf03beb882618",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/incendies-wajdi-mouawad-611263.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 46382,
+          "sha256": "2a8b2f6e60e8fd0b82e32020ea722c906909096620237cc26c99a029bdcc61a1"
+        },
+        "texture": {
+          "src": "./posters/texture/incendies-wajdi-mouawad-611263.jpg",
+          "width": 596,
+          "height": 842,
+          "bytes": 98292,
+          "sha256": "a648ddbf4c89df1fcfffad895a629e1e8e67eac351ceaeccd4ad029e359d2a2a"
+        },
+        "detail": {
+          "src": "./posters/detail/incendies-wajdi-mouawad-611263.jpg",
+          "width": 596,
+          "height": 842,
+          "bytes": 98292,
+          "sha256": "a648ddbf4c89df1fcfffad895a629e1e8e67eac351ceaeccd4ad029e359d2a2a"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/incendies-wajdi-mouawad-611263-01.jpg",
+            "width": 1080,
+            "height": 1350,
+            "bytes": 165301,
+            "sha256": "28aebe6665a6de1ee70aba92c1d50e977438bd90b532a6e5c782a613e1dfba41"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "incendies-wajdi-mouawad-43a2e2",
+      "metadata": {
+        "title": "Incendies",
+        "author": "Wajdi Mouawad",
+        "premiere_year": 2003
+      },
+      "source_sha256": "43a2e2a16d2105843e4b5bfd45fd58871e8052e103d88c373cca94e8d3bb8e3d",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/incendies-wajdi-mouawad-43a2e2.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 84430,
+          "sha256": "9713cf23df57c0d03429a3011a348db74969acad8546755973ce8da9ff41919e"
+        },
+        "texture": {
+          "src": "./posters/texture/incendies-wajdi-mouawad-43a2e2.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 661404,
+          "sha256": "43594f4ffbc53c952d32558883032babb47c8d4792defabd7f385465250eb9e4"
+        },
+        "detail": {
+          "src": "./posters/detail/incendies-wajdi-mouawad-43a2e2.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 1975461,
+          "sha256": "2910eed8a64a0587533b1cbd99521715f1e4ea5984218b8cc592272184eebeac"
+        },
+        "instagram": [
+          {
+            "src": "./posters/texture/incendies-wajdi-mouawad-43a2e2.jpg",
+            "width": 1448,
+            "height": 2048,
+            "bytes": 661404,
+            "sha256": "43594f4ffbc53c952d32558883032babb47c8d4792defabd7f385465250eb9e4"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": false
+      }
+    },
+    {
+      "id": "noces-de-sang-federico-garcia-lorca-67b5e1",
+      "metadata": {
+        "title": "Noces de sang",
+        "author": "Federico García Lorca",
+        "premiere_year": 1933
+      },
+      "source_sha256": "67b5e12dbf7851b4de4d3fb3956fd9c79c3723a4018115f9827bb9d5365f334f",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/noces-de-sang-federico-garcia-lorca-67b5e1.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 38321,
+          "sha256": "6d2584b2bcb38d69737bd45072b8ad2429b277c8b2fe1a3dcbf3851372794b4e"
+        },
+        "texture": {
+          "src": "./posters/texture/noces-de-sang-federico-garcia-lorca-67b5e1.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 241554,
+          "sha256": "9dff313fea2dbad6b876bd1fc9a83e8420c29a9dae0f6287f442715d6f53a77a"
+        },
+        "detail": {
+          "src": "./posters/detail/noces-de-sang-federico-garcia-lorca-67b5e1.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 673567,
+          "sha256": "3502962eeb9d10cbe264b8f324f767061aebee5665a333b094324ec440b8d8b6"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/noces-de-sang-federico-garcia-lorca-67b5e1-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 241851,
+            "sha256": "2ed62b703a276b9e7ba650e9223b652a245604437e9c7d9895b8b7db392d1f77"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "art-yasmina-reza-ce8f7f",
+      "metadata": {
+        "title": "Art",
+        "author": "Yasmina Reza",
+        "premiere_year": 1994
+      },
+      "source_sha256": "ce8f7f0080cd6f5030f5baee87461ff25500adfc756e6f7363ee3620f9283724",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/art-yasmina-reza-ce8f7f.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 26985,
+          "sha256": "b23f11611782138a1efb223f121aed0798216147d9fcd3272e9437a43a43254e"
+        },
+        "texture": {
+          "src": "./posters/texture/art-yasmina-reza-ce8f7f.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 199307,
+          "sha256": "ecd67260416388df77375aaad823488c5d1d1d25925bc84f0165b2dc8dc479ee"
+        },
+        "detail": {
+          "src": "./posters/detail/art-yasmina-reza-ce8f7f.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 588506,
+          "sha256": "09a3f66cd22316fa31df363f64ee6480fea96ed940ff8d7831d5761f571e060f"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/art-yasmina-reza-ce8f7f-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 195644,
+            "sha256": "f352d1d4732e6d8694a34be3c216a1a76ab239469732efec6f6a334c7d7b7113"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    },
+    {
+      "id": "4-48-psychose-sarah-kane-e27049",
+      "metadata": {
+        "title": "4.48 Psychose",
+        "author": "Sarah Kane",
+        "premiere_year": 2000
+      },
+      "source_sha256": "e27049377a75992c1f23605157ac3df3d304e500b140c9a278c44183afea57b0",
+      "images": {
+        "thumbnail": {
+          "src": "./posters/thumbnail/4-48-psychose-sarah-kane-e27049.jpg",
+          "width": 362,
+          "height": 512,
+          "bytes": 61405,
+          "sha256": "e4bb45544daa6080689bd84f83b4810f412790199f6fd7a8a7f2574ff064b711"
+        },
+        "texture": {
+          "src": "./posters/texture/4-48-psychose-sarah-kane-e27049.jpg",
+          "width": 1448,
+          "height": 2048,
+          "bytes": 1584019,
+          "sha256": "5915144f83710d5c3760fe959afbc01099f130d05919dcf891c43ff3771e4d81"
+        },
+        "detail": {
+          "src": "./posters/detail/4-48-psychose-sarah-kane-e27049.jpg",
+          "width": 2897,
+          "height": 4096,
+          "bytes": 8828539,
+          "sha256": "987ed5208fbf51938bda4d1f8052a060601f9ac49510f06c9caab90116cf3042"
+        },
+        "instagram": [
+          {
+            "src": "./posters/instagram/4-48-psychose-sarah-kane-e27049-01.jpg",
+            "width": 1639,
+            "height": 2048,
+            "bytes": 1320680,
+            "sha256": "61da744ea4a49500556b5b30ecfbb8c81ff8847462f0e9b5f5aa5c7e8b5f83c8"
+          }
+        ]
+      },
+      "instagram": {
+        "student_created": true
+      }
+    }
+  ]
+}

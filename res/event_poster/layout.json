@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "image": "event-poster.png",
+  "width": 3508,
+  "height": 4961,
+  "dpi": 300,
+  "columns": 6,
+  "rows": 6,
+  "poster_count": 32,
+  "filler_count": 4,
+  "seed": 2026,
+  "margin": 0,
+  "gutter": 0,
+  "min_fillers": 1,
+  "hashtag": "#IEE 2026",
+  "title": "CRÉATIONS SUR SCÈNES",
+  "font": "Arial Bold.ttf",
+  "palette": [
+    "#f5c842",
+    "#ec674e",
+    "#293db4",
+    "#c9dc72",
+    "#b5a0d6",
+    "#191919"
+  ],
+  "cells": [
+    {
+      "row": 0,
+      "column": 0,
+      "box": [
+        0,
+        0,
+        584,
+        826
+      ],
+      "kind": "poster",
+      "id": "4-48-psychose-sarah-kane-e27049",
+      "image_box": [
+        0,
+        0,
+        584,
+        825
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "box": [
+        584,
+        0,
+        1169,
+        826
+      ],
+      "kind": "poster",
+      "id": "antigone-jean-anouilh-5dc1b5",
+      "image_box": [
+        584,
+        0,
+        1168,
+        826
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "box": [
+        1169,
+        0,
+        1754,
+        826
+      ],
+      "kind": "poster",
+      "id": "les-raisins-de-la-colere-8d1f8c",
+      "image_box": [
+        1169,
+        0,
+        1753,
+        826
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "box": [
+        1754,
+        0,
+        2338,
+        826
+      ],
+      "kind": "poster",
+      "id": "4-48-psychose-sarah-kane-f05b8e",
+      "image_box": [
+        1754,
+        0,
+        2338,
+        825
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "box": [
+        2338,
+        0,
+        2923,
+        826
+      ],
+      "kind": "poster",
+      "id": "top-girls-caryl-churchill-d9a27c",
+      "image_box": [
+        2338,
+        0,
+        2923,
+        826
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "box": [
+        2923,
+        0,
+        3508,
+        826
+      ],
+      "kind": "poster",
+      "id": "top-girls-caryl-churchill-c19834",
+      "image_box": [
+        2923,
+        0,
+        3508,
+        826
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "box": [
+        0,
+        826,
+        584,
+        1653
+      ],
+      "kind": "poster",
+      "id": "rhinoceros-eugene-ionesco-6b569c",
+      "image_box": [
+        0,
+        826,
+        584,
+        1652
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "box": [
+        584,
+        826,
+        1169,
+        1653
+      ],
+      "kind": "poster",
+      "id": "dans-la-solitude-des-champs-de-coton-bernard-marie-koltes-cda4a7",
+      "image_box": [
+        584,
+        826,
+        1169,
+        1653
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "box": [
+        1169,
+        826,
+        1754,
+        1653
+      ],
+      "kind": "poster",
+      "id": "le-dieu-du-carnage-yasmina-reza-da697f",
+      "image_box": [
+        1169,
+        826,
+        1754,
+        1653
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "box": [
+        1754,
+        826,
+        2338,
+        1653
+      ],
+      "kind": "poster",
+      "id": "l-orfevrerie-emma-mihalyi-316c54",
+      "image_box": [
+        1754,
+        826,
+        2338,
+        1652
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "box": [
+        2338,
+        826,
+        2923,
+        1653
+      ],
+      "kind": "poster",
+      "id": "antigone-jean-anouilh-21eada",
+      "image_box": [
+        2338,
+        826,
+        2923,
+        1653
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "box": [
+        2923,
+        826,
+        3508,
+        1653
+      ],
+      "kind": "event",
+      "background": "#c9dc72",
+      "text_mode": "both"
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "box": [
+        0,
+        1653,
+        584,
+        2480
+      ],
+      "kind": "poster",
+      "id": "un-desir-nomme-tramway-c7f1cc",
+      "image_box": [
+        0,
+        1653,
+        584,
+        2479
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "box": [
+        584,
+        1653,
+        1169,
+        2480
+      ],
+      "kind": "poster",
+      "id": "noces-de-sang-federico-garcia-lorca-b0b749",
+      "image_box": [
+        584,
+        1653,
+        1169,
+        2480
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "box": [
+        1169,
+        1653,
+        1754,
+        2480
+      ],
+      "kind": "poster",
+      "id": "incendies-wajdi-mouawad-ded4ec",
+      "image_box": [
+        1169,
+        1653,
+        1754,
+        2480
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "box": [
+        1754,
+        1653,
+        2338,
+        2480
+      ],
+      "kind": "poster",
+      "id": "une-maison-de-poupee-270f03",
+      "image_box": [
+        1754,
+        1653,
+        2338,
+        2479
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "box": [
+        2338,
+        1653,
+        2923,
+        2480
+      ],
+      "kind": "poster",
+      "id": "le-canard-sauvage-485451",
+      "image_box": [
+        2338,
+        1653,
+        2923,
+        2480
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "box": [
+        2923,
+        1653,
+        3508,
+        2480
+      ],
+      "kind": "poster",
+      "id": "le-misanthrope-moliere-aaf657",
+      "image_box": [
+        2923,
+        1653,
+        3508,
+        2480
+      ]
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "box": [
+        0,
+        2480,
+        584,
+        3307
+      ],
+      "kind": "poster",
+      "id": "noces-de-sang-federico-garcia-lorca-67b5e1",
+      "image_box": [
+        0,
+        2480,
+        584,
+        3306
+      ]
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "box": [
+        584,
+        2480,
+        1169,
+        3307
+      ],
+      "kind": "poster",
+      "id": "papa-doit-manger-marie-ndiaye-a64596",
+      "image_box": [
+        584,
+        2480,
+        1169,
+        3307
+      ]
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "box": [
+        1169,
+        2480,
+        1754,
+        3307
+      ],
+      "kind": "poster",
+      "id": "4-48-psychose-sarah-kane-d230a9",
+      "image_box": [
+        1169,
+        2480,
+        1754,
+        3307
+      ]
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "box": [
+        1754,
+        2480,
+        2338,
+        3307
+      ],
+      "kind": "poster",
+      "id": "incendies-wajdi-mouawad-873f22",
+      "image_box": [
+        1754,
+        2480,
+        2338,
+        3306
+      ]
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "box": [
+        2338,
+        2480,
+        2923,
+        3307
+      ],
+      "kind": "poster",
+      "id": "la-mouche-a1abb7",
+      "image_box": [
+        2338,
+        2480,
+        2923,
+        3307
+      ]
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "box": [
+        2923,
+        2480,
+        3508,
+        3307
+      ],
+      "kind": "poster",
+      "id": "rhinoceros-eugene-ionesco-608d7b",
+      "image_box": [
+        2923,
+        2480,
+        3508,
+        3307
+      ]
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "box": [
+        0,
+        3307,
+        584,
+        4134
+      ],
+      "kind": "poster",
+      "id": "scenes-from-a-marriage-caf680",
+      "image_box": [
+        0,
+        3307,
+        584,
+        4133
+      ]
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "box": [
+        584,
+        3307,
+        1169,
+        4134
+      ],
+      "kind": "poster",
+      "id": "4-48-psychose-sarah-kane-7b9b4b",
+      "image_box": [
+        584,
+        3307,
+        1169,
+        4134
+      ]
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "box": [
+        1169,
+        3307,
+        1754,
+        4134
+      ],
+      "kind": "poster",
+      "id": "incendies-wajdi-mouawad-611263",
+      "image_box": [
+        1169,
+        3307,
+        1754,
+        4133
+      ]
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "box": [
+        1754,
+        3307,
+        2338,
+        4134
+      ],
+      "kind": "poster",
+      "id": "rhinoceros-eugene-ionesco-8d3f93",
+      "image_box": [
+        1754,
+        3307,
+        2338,
+        4133
+      ]
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "box": [
+        2338,
+        3307,
+        2923,
+        4134
+      ],
+      "kind": "poster",
+      "id": "art-yasmina-reza-ce8f7f",
+      "image_box": [
+        2338,
+        3307,
+        2923,
+        4134
+      ]
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "box": [
+        2923,
+        3307,
+        3508,
+        4134
+      ],
+      "kind": "event",
+      "background": "#ec674e",
+      "text_mode": "hashtag"
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "box": [
+        0,
+        4134,
+        584,
+        4961
+      ],
+      "kind": "poster",
+      "id": "incendies-wajdi-mouawad-43a2e2",
+      "image_box": [
+        0,
+        4134,
+        584,
+        4960
+      ]
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "box": [
+        584,
+        4134,
+        1169,
+        4961
+      ],
+      "kind": "poster",
+      "id": "oh-les-beaux-jours-samuel-beckett-ad8674",
+      "image_box": [
+        584,
+        4134,
+        1169,
+        4961
+      ]
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "box": [
+        1169,
+        4134,
+        1754,
+        4961
+      ],
+      "kind": "event",
+      "background": "#b5a0d6",
+      "text_mode": "hashtag"
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "box": [
+        1754,
+        4134,
+        2338,
+        4961
+      ],
+      "kind": "event",
+      "background": "#f5c842",
+      "text_mode": "both"
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "box": [
+        2338,
+        4134,
+        2923,
+        4961
+      ],
+      "kind": "poster",
+      "id": "huis-clos-jean-paul-sartre-134baa",
+      "image_box": [
+        2338,
+        4134,
+        2923,
+        4961
+      ]
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "box": [
+        2923,
+        4134,
+        3508,
+        4961
+      ],
+      "kind": "poster",
+      "id": "dom-juan-moliere-0cbebb",
+      "image_box": [
+        2923,
+        4134,
+        3508,
+        4961
+      ]
+    }
+  ]
+}

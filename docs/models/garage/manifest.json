@@ -1,0 +1,353 @@
+{
+  "schema_version": 2,
+  "credit": "TH-Studio",
+  "credit_url": "https://www.cgtrader.com/designers/th-studio",
+  "texture_size": 2048,
+  "detail_texture_size": 1024,
+  "normal_source_convention": "opengl",
+  "ao": {
+    "size": [
+      3072,
+      2048
+    ],
+    "uv_channel": 1,
+    "distance_metres": 1.5,
+    "samples": 64
+  },
+  "parts": [
+    {
+      "id": "a",
+      "src": "./models/garage/garage-a.glb",
+      "bytes": 53396,
+      "sha256": "ec73e6061425a4dfcdbf0909aaffdaf4ee1aa634a9103a7e2fb9b9ff5b65c0e3",
+      "source_sha256": "348b95a20b94b16b3a1960b9dd5b1bc8667a42500e46e056080085b1c931f053",
+      "triangles": 712,
+      "bounds": [
+        [
+          -20.35924,
+          0.1,
+          -12.91948
+        ],
+        [
+          20.36948,
+          11.36189,
+          10.4
+        ]
+      ]
+    },
+    {
+      "id": "b",
+      "src": "./models/garage/garage-b.glb",
+      "bytes": 23384,
+      "sha256": "5f91bd21a5c65390695662b0224f0e6f778ac185b34d5ada24673d25b6d162b7",
+      "source_sha256": "1a0f0ff154144bd518624868c6492adffcb6c7cfc96f3314aefed11fa448de5e",
+      "triangles": 304,
+      "bounds": [
+        [
+          -20.02338,
+          -0.0,
+          -10.75727
+        ],
+        [
+          20.0,
+          9.35603,
+          10.0
+        ]
+      ]
+    },
+    {
+      "id": "c",
+      "src": "./models/garage/garage-c.glb",
+      "bytes": 224520,
+      "sha256": "1204b99b5ba136b2fba63eb52f775969c819c5871278d77af5a788577678cbef",
+      "source_sha256": "fc1e1c5829edc6ff8d4a554819f2c00d1e30d8252770c1aa2ac16bf37c064511",
+      "triangles": 2798,
+      "bounds": [
+        [
+          -20.30332,
+          7.95202,
+          -10.13316
+        ],
+        [
+          20.30782,
+          11.22634,
+          10.13331
+        ]
+      ]
+    },
+    {
+      "id": "d",
+      "src": "./models/garage/garage-d.glb",
+      "bytes": 160160,
+      "sha256": "30dbc316e20322093661579b2720dd6bb82570466dab6c69d8e11c1efb8890f7",
+      "source_sha256": "f94af720428523125545abf1c0644bb9b109819caec5e693673135cb270a4203",
+      "triangles": 1964,
+      "bounds": [
+        [
+          -20.2858,
+          -0.0,
+          -12.71881
+        ],
+        [
+          20.29031,
+          11.32714,
+          10.40006
+        ]
+      ]
+    },
+    {
+      "id": "e",
+      "src": "./models/garage/garage-e.glb",
+      "bytes": 438616,
+      "sha256": "58bf5b4d8ecb971638b8b1eb023765a852923ec3fbf550ab992790b62b4af8f1",
+      "source_sha256": "91ea4efcd2a8c388580f18be15a604c46774cc24c1525fa2038545b481300f7b",
+      "triangles": 5986,
+      "bounds": [
+        [
+          -20.03359,
+          0.12611,
+          -12.72445
+        ],
+        [
+          20.03127,
+          11.25555,
+          9.99116
+        ]
+      ]
+    }
+  ],
+  "textures": {
+    "albedo": {
+      "src": "./models/garage/albedo.webp",
+      "bytes": 876426,
+      "sha256": "7b99675bbe13da515fd5033acdbc7780a3999a03ec331b0028bf7aeb661c183f"
+    },
+    "normal": {
+      "src": "./models/garage/normal.webp",
+      "bytes": 1141372,
+      "sha256": "f6086a43de60b6fcf0c1a841d00d741612dea3f17df02b177d576b880f8be6ad"
+    },
+    "surface": {
+      "src": "./models/garage/surface.webp",
+      "bytes": 325568,
+      "sha256": "89495f8a318392b16cdf5d606c6fdee518360dbf9d64086122e16c6f82498d93"
+    },
+    "ao": {
+      "src": "./models/garage/ao.webp",
+      "bytes": 1454536,
+      "sha256": "bc68a497ef28d8e8d048064c0b2108eb898c292d49927197d044aeca6bb6f84e"
+    }
+  },
+  "lighting": {
+    "sun": {
+      "position": [
+        4,
+        17,
+        12
+      ],
+      "color": "#fff1d9",
+      "linear_color": [
+        1,
+        0.88,
+        0.69
+      ],
+      "intensity": 7
+    },
+    "ambient": {
+      "sky": "#dceaff",
+      "ground": "#8a7964",
+      "intensity": 0.5
+    },
+    "fog": {
+      "color": "#c5cbd0",
+      "density": 0.006
+    },
+    "exposure": 1,
+    "roughness": {
+      "contrast": 3,
+      "pivot": 0.62,
+      "minimum": 0.25,
+      "maximum": 1
+    },
+    "floor": {
+      "height": 0.2,
+      "normal_scale": 0.35
+    },
+    "sky": {
+      "zenith": [
+        0.35,
+        0.7,
+        1.5
+      ],
+      "horizon": [
+        2.4,
+        2.5,
+        2.7
+      ],
+      "ground": [
+        0.22,
+        0.19,
+        0.16
+      ],
+      "intensity": 0.5,
+      "texture": {
+        "src": "./models/garage/sky.hdr",
+        "bytes": 11313,
+        "sha256": "d851a59a62e8bf304e7f18f7dbad976436292e2ac4d0b42c8778e69030c407be"
+      }
+    },
+    "probe": {
+      "position": [
+        0,
+        3,
+        0
+      ],
+      "box_min": [
+        -20,
+        0.2,
+        -10
+      ],
+      "box_max": [
+        20,
+        11.4,
+        10
+      ],
+      "intensity": 4,
+      "face_size": 512,
+      "samples": 64,
+      "faces": [
+        {
+          "src": "./models/garage/hall-px.hdr",
+          "bytes": 850835,
+          "sha256": "d49d0934f1c9e7ef73b8e9a2d59677e18f68e1d3848653a465efd1cdd2eb3f93",
+          "face": "px",
+          "world_forward": [
+            -1,
+            0,
+            0
+          ],
+          "world_up": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "src": "./models/garage/hall-nx.hdr",
+          "bytes": 857906,
+          "sha256": "3a109a209c642f2dd22c6518c2acdeae160da1f6654db8e21c7ce2292eb69df3",
+          "face": "nx",
+          "world_forward": [
+            1,
+            0,
+            0
+          ],
+          "world_up": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "src": "./models/garage/hall-py.hdr",
+          "bytes": 829496,
+          "sha256": "4dc97a026bc7cbbb348ba47b88532ee6379edb9026065f14506af8ff5460d790",
+          "face": "py",
+          "world_forward": [
+            0,
+            1,
+            0
+          ],
+          "world_up": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "src": "./models/garage/hall-ny.hdr",
+          "bytes": 798835,
+          "sha256": "2bf1fe66c36ff38ef571b9156e5770059cec2ef61f062b10012eded90efde60d",
+          "face": "ny",
+          "world_forward": [
+            0,
+            -1,
+            0
+          ],
+          "world_up": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "src": "./models/garage/hall-pz.hdr",
+          "bytes": 844155,
+          "sha256": "521b34124eb1d9bfdfd97bb283bebf578f10352d3e034695be8ef833701a655c",
+          "face": "pz",
+          "world_forward": [
+            0,
+            0,
+            1
+          ],
+          "world_up": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "src": "./models/garage/hall-nz.hdr",
+          "bytes": 833727,
+          "sha256": "75935ecce41df42b11ee8d235d9ceca1adda27ea647af0d8565fd722d4f05f5d",
+          "face": "nz",
+          "world_forward": [
+            0,
+            0,
+            -1
+          ],
+          "world_up": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "includes_posters": false,
+      "encoding": "Radiance RGBE, linear scene radiance",
+      "capture_seconds": 11.55
+    }
+  },
+  "initial_parts": [
+    "a",
+    "c"
+  ],
+  "remaining_parts": [
+    "b",
+    "d",
+    "e"
+  ],
+  "floor_y": 0.2,
+  "walk_bounds": {
+    "x": [
+      -17.5,
+      17.5
+    ],
+    "z": [
+      -7.8,
+      7.8
+    ]
+  },
+  "overview": {
+    "position": [
+      16,
+      2.1,
+      0
+    ],
+    "target": [
+      -8,
+      2.0,
+      0
+    ]
+  }
+}

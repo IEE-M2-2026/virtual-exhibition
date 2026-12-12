@@ -1,0 +1,435 @@
+[
+  {
+    "filename": "Affiche A3 Le Misanthrope Zoe Manenti.pdf",
+    "title": "Le misanthrope",
+    "author": "Molière",
+    "delivery_id": "P01",
+    "student_ids": [
+      "S22"
+    ],
+    "work_id": "P01",
+    "instagram": {
+      "filename": "Le Misanthrope Instagram - Zoé Manenti.pdf"
+    }
+  },
+  {
+    "filename": "DOUÉ_Affiche.pdf",
+    "title": "Un désir nommé tramway",
+    "delivery_id": "P02",
+    "student_ids": [
+      "S12"
+    ],
+    "work_id": "P02",
+    "instagram": {
+      "filename": "DOUÉ_Affiche instagram V2.pdf"
+    }
+  },
+  {
+    "filename": "Affiche Le Canard Sauvage_Emma Crouzet-Melis.pdf",
+    "title": "Le Canard Sauvage",
+    "delivery_id": "P03",
+    "student_ids": [
+      "S10"
+    ],
+    "work_id": "P03",
+    "instagram": {
+      "filename": "Affiche Le Canard Sauvage FORMAT INSTAGRAM_Emma Crouzet-Melis .pdf"
+    }
+  },
+  {
+    "filename": "Affiche Une Maison de Poupée - ARRONDEAU Zelie.png",
+    "title": "Une Maison de Poupée",
+    "delivery_id": "P04",
+    "student_ids": [
+      "S02"
+    ],
+    "work_id": "P04",
+    "instagram": {
+      "filename": "Insta Une Maison de Poupée - ARRONDEAU Zélie.pdf"
+    }
+  },
+  {
+    "filename": "GANDREY_Emma_Affiche_Incendies_V4.jpg",
+    "title": "Incendies",
+    "author": "Wajdi Mouawad",
+    "premiere_year": 2003,
+    "delivery_id": "P05",
+    "student_ids": [
+      "S16"
+    ],
+    "work_id": "P05",
+    "instagram": {
+      "filename": "GANDREY_Emma_Affiche_Incendies déclinaison_RS.jpg"
+    }
+  },
+  {
+    "filename": "Inès Thiebaud_ le DIeu du carnage.pdf",
+    "title": "Le Dieu du carnage",
+    "author": "Yasmina Reza",
+    "premiere_year": 2006,
+    "delivery_id": "P06",
+    "student_ids": [
+      "S35"
+    ],
+    "work_id": "P06",
+    "instagram": {
+      "filename": "Le dieu du carnage Inès Thiebaud.png"
+    }
+  },
+  {
+    "filename": "Affiche oh les beaux jours_Soyi LEE_V3.pdf",
+    "title": "Oh les beaux jours",
+    "author": "Samuel Beckett",
+    "premiere_year": 1961,
+    "delivery_id": "P07",
+    "student_ids": [
+      "S20"
+    ],
+    "work_id": "P07",
+    "instagram": {
+      "filename": "Affiche oh beaux jours_Soyi LEE_Instagram_V2.png"
+    }
+  },
+  {
+    "filename": "Bermond_Lisa_dom_juan_final_09-12.pdf",
+    "title": "Dom Juan",
+    "author": "Molière",
+    "premiere_year": 1665,
+    "delivery_id": "P08",
+    "student_ids": [
+      "S05"
+    ],
+    "work_id": "P08",
+    "instagram": {
+      "filename": "Bermond_Lisa_dom_juan_final_reseaux_09-12.pdf"
+    }
+  },
+  {
+    "filename": "Emanuella Coquet Affiche finale top girls.pdf",
+    "title": "Top Girls",
+    "author": "Caryl Churchill",
+    "premiere_year": 1982,
+    "delivery_id": "P09",
+    "student_ids": [
+      "S09"
+    ],
+    "work_id": "P09",
+    "instagram": {
+      "filename": "insta TOP GIRLS Emanuella Coquet 09.12.26.png"
+    }
+  },
+  {
+    "filename": "Rhinocéros_Ionesco_SAINT-ANDRE_Rachel_05122026.pdf",
+    "title": "Rhinocéros",
+    "author": "Eugène Ionesco",
+    "premiere_year": 1959,
+    "delivery_id": "P10",
+    "student_ids": [
+      "S30"
+    ],
+    "work_id": "P10",
+    "instagram": {
+      "filename": "Rhinocéros_Ionesco_Instagram_v2_Rachel_SAINT-ANDRE.png"
+    }
+  },
+  {
+    "filename": "Antigone_Aliki Politidi.png",
+    "title": "Antigone",
+    "author": "Jean Anouilh",
+    "premiere_year": 1944,
+    "delivery_id": "P11",
+    "student_ids": [
+      "S27"
+    ],
+    "work_id": "P11",
+    "instagram": {
+      "filename": "Insta Affiche Antigone_Aliki Politidi.pdf"
+    }
+  },
+  {
+    "filename": "affiche_Amos_Mezoui-Ondo_l'orfevrerie_V2.pdf",
+    "title": "L'Orfèvrerie",
+    "author": "Emma Mihalyi",
+    "delivery_id": "P12",
+    "student_ids": [
+      "S25"
+    ],
+    "work_id": "P12",
+    "instagram": {
+      "filename": "affiche_V2_reseaux-sociaux_Amos.pdf"
+    }
+  },
+  {
+    "filename": "Raisins de la colère V3 - Swanny Mayet.png",
+    "title": "Les raisins de la colère",
+    "delivery_id": "P13",
+    "student_ids": [
+      "S24"
+    ],
+    "work_id": "P13",
+    "instagram": {
+      "filename": "INSTA Raisins de la colère - Swanny Mayet.png"
+    }
+  },
+  {
+    "filename": "Augier Juliette Scenes From a Marriage V2.pdf",
+    "title": "Scenes from a marriage",
+    "delivery_id": "P14",
+    "student_ids": [
+      "S03"
+    ],
+    "work_id": "P14",
+    "instagram": {
+      "filename": "Augier Juliette Scenes From a Marriage RS.pdf"
+    }
+  },
+  {
+    "filename": "Affiche Clara Quesney - Papa doit manger.png",
+    "title": "Papa doit manger",
+    "author": "Marie NDiaye",
+    "premiere_year": 2003,
+    "delivery_id": "P15",
+    "student_ids": [
+      "S29"
+    ],
+    "work_id": "P15",
+    "instagram": {
+      "filename": "Affiche format RS Clara Quesney.png"
+    }
+  },
+  {
+    "filename": "Incendies affiche finale - Clara Chemaly.pdf",
+    "title": "Incendies",
+    "author": "Wajdi Mouawad",
+    "premiere_year": 2003,
+    "delivery_id": "P16",
+    "student_ids": [
+      "S08"
+    ],
+    "work_id": "P16",
+    "instagram": {
+      "filename": "affiche incendie instagram Clara Chemaly .pdf"
+    }
+  },
+  {
+    "filename": "Version finale affiche Top Girls Maxence Soizeau.pdf",
+    "title": "Top Girls",
+    "author": "Caryl Churchill",
+    "premiere_year": 1982,
+    "delivery_id": "P17",
+    "student_ids": [
+      "S33"
+    ],
+    "work_id": "P17",
+    "instagram": {
+      "filename": "Maxence Soizeau Affiche Top Girls RS.pdf"
+    }
+  },
+  {
+    "filename": "CapucineCathebras_4.48 Psychose_SarahKane_V2.pdf",
+    "title": "4.48 Psychose",
+    "author": "Sarah Kane",
+    "premiere_year": 2000,
+    "delivery_id": "P18",
+    "student_ids": [
+      "S07"
+    ],
+    "work_id": "P18"
+  },
+  {
+    "filename": "Version 2 Affiche Rhinocéros- SEEBACHER Marlène.pdf",
+    "title": "Rhinocéros",
+    "author": "Eugène Ionesco",
+    "premiere_year": 1959,
+    "delivery_id": "P19",
+    "student_ids": [
+      "S31"
+    ],
+    "work_id": "P19",
+    "instagram": {
+      "filename": "V2 Marlène SEEBACHER- Affiche instagram Rhinocéros .jpg"
+    }
+  },
+  {
+    "filename": "Rhinocéros.M.Barry.V2.pdf",
+    "title": "Rhinocéros",
+    "author": "Eugène Ionesco",
+    "premiere_year": 1959,
+    "delivery_id": "P20",
+    "student_ids": [
+      "S04"
+    ],
+    "work_id": "P20",
+    "instagram": {
+      "filename": "rhinocéros - marly barry - instagram.pdf"
+    }
+  },
+  {
+    "filename": "[ ] Affiche Huis Clos - Juliette Poultier et Alice Hellot - v3.pdf",
+    "title": "Huis clos",
+    "author": "Jean-Paul Sartre",
+    "premiere_year": 1944,
+    "delivery_id": "P21",
+    "student_ids": [
+      "S17",
+      "S28"
+    ],
+    "work_id": "P21",
+    "instagram": {
+      "filename": "[ ] Huis Clos - insta - Alice Hellot & Juliette Poultier - v2.pdf"
+    }
+  },
+  {
+    "filename": "Clémence Lefèvre - A3 haute qualité numérique - Dans la solitude des champs de coton.pdf",
+    "title": "Dans la solitude des champs de coton",
+    "author": "Bernard-Marie Koltès",
+    "premiere_year": 1987,
+    "delivery_id": "P22",
+    "student_ids": [
+      "S21"
+    ],
+    "work_id": "P22",
+    "instagram": {
+      "filename": "Clémence Lefèvre- format instagram- Dans la solitude des champs de coton.png"
+    }
+  },
+  {
+    "filename": "Antigone affiche - Matarasso - Bouverne.png",
+    "title": "Antigone",
+    "author": "Jean Anouilh",
+    "premiere_year": 1944,
+    "delivery_id": "P23",
+    "student_ids": [
+      "S23",
+      "S06"
+    ],
+    "work_id": "P23",
+    "instagram": {
+      "filename": "Affiche format instagram Matarasso - Bouverne.png"
+    }
+  },
+  {
+    "filename": "FEDE Rudjie_Affiche_Psychose.pdf",
+    "title": "4.48 Psychose",
+    "author": "Sarah Kane",
+    "premiere_year": 2000,
+    "delivery_id": "P24",
+    "student_ids": [
+      "S14"
+    ],
+    "work_id": "P24",
+    "instagram": {
+      "filename": "Insta Affiche Psychose - Rudjie FEDE.png"
+    }
+  },
+  {
+    "filename": "KOSTIC Nina - Affiche - Noces de Sang.pdf",
+    "title": "Noces de sang",
+    "author": "Federico García Lorca",
+    "premiere_year": 1933,
+    "delivery_id": "P25",
+    "student_ids": [
+      "S19"
+    ],
+    "work_id": "P25",
+    "instagram": {
+      "filename": "KOSTIC Nina - Carrousel Instagram - Noces de Sang.pdf",
+      "panels": 5
+    }
+  },
+  {
+    "filename": "JadeMounier V2.jpg",
+    "title": "La Mouche",
+    "delivery_id": "P26",
+    "student_ids": [
+      "S26"
+    ],
+    "work_id": "P26",
+    "instagram": {
+      "filename": "La_Mouche_instagram_4x5.png"
+    }
+  },
+  {
+    "filename": "Affiche Pyschose - Enzo Jacob - Version Fluo.pdf",
+    "title": "4.48 Psychose",
+    "author": "Sarah Kane",
+    "premiere_year": 2000,
+    "delivery_id": "P27",
+    "student_ids": [
+      "S18"
+    ],
+    "work_id": "P27",
+    "variant": "Fluo",
+    "instagram": {
+      "filename": "Affiche Enzo Jacob - Version Fluo Instagram.pdf"
+    }
+  },
+  {
+    "filename": "incendies - solène simon - final.png",
+    "title": "Incendies",
+    "author": "Wajdi Mouawad",
+    "premiere_year": 2003,
+    "delivery_id": "P28",
+    "student_ids": [
+      "S32"
+    ],
+    "work_id": "P28",
+    "instagram": {
+      "filename": "insta affiche solène simon.png"
+    }
+  },
+  {
+    "filename": "Affiche Incendies Aurore AMARI Version Finale.pdf",
+    "title": "Incendies",
+    "author": "Wajdi Mouawad",
+    "premiere_year": 2003,
+    "delivery_id": "P29",
+    "student_ids": [
+      "S01"
+    ],
+    "work_id": "P29"
+  },
+  {
+    "title": "Noces de sang",
+    "author": "Federico García Lorca",
+    "premiere_year": 1933,
+    "filename": "DUMASLola_affiche_V2.pdf",
+    "delivery_id": "P30",
+    "student_ids": [
+      "S13"
+    ],
+    "work_id": "P30",
+    "instagram": {
+      "filename": "DUMASLola_affiche_instagram.pdf"
+    }
+  },
+  {
+    "title": "Art",
+    "author": "Yasmina Reza",
+    "premiere_year": 1994,
+    "filename": "Affiche ART_Zohra Tanouti.pdf",
+    "delivery_id": "P31",
+    "student_ids": [
+      "S34"
+    ],
+    "work_id": "P31",
+    "instagram": {
+      "filename": "V.RS_ART_Zohra TANOUTI .pdf"
+    }
+  },
+  {
+    "title": "4.48 Psychose",
+    "author": "Sarah Kane",
+    "premiere_year": 2000,
+    "filename": "Affiche Psychose - Enzo Jacob V3.pdf",
+    "delivery_id": "P32",
+    "student_ids": [
+      "S18"
+    ],
+    "work_id": "P27",
+    "variant": "Classique",
+    "instagram": {
+      "filename": "Affiche Psychose - Enzo Jacob - Format Instagram.pdf"
+    }
+  }
+]

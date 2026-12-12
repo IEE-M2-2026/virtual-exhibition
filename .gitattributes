@@ -1,0 +1,2 @@
+# Preserve PDF originals byte-for-byte; never diff or normalize them as text.
+*.pdf binary
