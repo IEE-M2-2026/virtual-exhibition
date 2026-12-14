@@ -106,7 +106,8 @@
       "id": "le-canard-sauvage-henrik-ibsen-485451",
       "metadata": {
         "title": "Le Canard Sauvage",
-        "author": "Henrik Ibsen"
+        "author": "Henrik Ibsen",
+        "director": "Thomas Ostermeier"
       },
       "source_sha256": "485451a464fc6b06bdfc09df6ab3c7e31e99d3d51242f7a63ba5c178e7bee0e8",
       "images": {

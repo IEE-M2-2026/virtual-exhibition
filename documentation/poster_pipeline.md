@@ -46,7 +46,7 @@ EXIF orientation is applied. Embedded raster ICC profiles are converted to sRGB,
 Each output poster contains:
 
 - `id`: the play title and playwright as an ASCII slug, followed by the first six hexadecimal characters of the original file's SHA-256. A conflicting prefix is extended only as far as necessary to distinguish files with the same slug. Exact duplicate originals with the same public slug are rejected. Unknown fields are omitted; if neither field yields a usable slug, use the neutral fallback `poster`. Original filenames never contribute to public names or IDs.
-- `metadata`: only the public fields `title`, `author` and `premiere_year`, when present. `author` is the playwright; `premiere_year` is the year of first stage production. The original `filename` and any other local fields are excluded through an explicit allowlist.
+- `metadata` includes the public fields `title`, `author`, `director` and `premiere_year` when present. `author` credits the playwright and `director` credits the stage director. `premiere_year` is the year of first stage production. An explicit allowlist excludes the original `filename` and other local fields.
 - `source_sha256`: a checksum of the original file.
 - `images`: `thumbnail`, `texture` and `detail`, each with `src`, `width`, `height`, `bytes` and `sha256`.
 - `images.instagram`: an ordered array of normalized social visuals with the same asset fields. `instagram.student_created` indicates whether a student adaptation was supplied. Otherwise the array references the existing texture rendition, without generating a duplicate.

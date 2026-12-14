@@ -254,7 +254,7 @@ def prepare(args):
             item = {
                 'id': identifier,
                 # An allowlist prevents local filenames and future private fields leaking.
-                'metadata': {key: entry[key] for key in ('title', 'author', 'premiere_year')
+                'metadata': {key: entry[key] for key in ('title', 'author', 'director', 'premiere_year')
                              if key in entry},
                 'source_sha256': source_digest,
                 'images': {},

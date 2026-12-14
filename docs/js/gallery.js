@@ -33,13 +33,16 @@ function titleOf(poster) {
 }
 
 function makeCard(poster, index) {
+  const { author, director } = poster.metadata;
+  const directionCredit = director ? `Mise en scène de ${director}` : '';
   const card = document.createElement('li');
   card.className = 'poster-card';
   const link = document.createElement('a');
   link.className = 'poster-link';
   link.href = `#poster=${encodeURIComponent(poster.id)}`;
   link.dataset.posterId = poster.id;
-  link.setAttribute('aria-label', `Voir l’affiche « ${titleOf(poster)} »${poster.metadata.author ? `, ${poster.metadata.author}` : ''}`);
+  const label = [`Voir l’affiche « ${titleOf(poster)} »`, author, directionCredit];
+  link.setAttribute('aria-label', label.filter(Boolean).join(', '));
   link.addEventListener('click', (event) => {
     if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     returnFocus = link;
@@ -72,11 +75,11 @@ function makeCard(poster, index) {
   title.className = 'poster-title';
   title.textContent = titleOf(poster);
   caption.append(title);
-  if (poster.metadata.author) {
-    const author = document.createElement('p');
-    author.className = 'poster-author';
-    author.textContent = poster.metadata.author;
-    caption.append(author);
+  for (const credit of [author, directionCredit].filter(Boolean)) {
+    const line = document.createElement('p');
+    line.className = 'poster-author';
+    line.textContent = credit;
+    caption.append(line);
   }
   link.append(frame, caption);
   card.append(link);
@@ -122,6 +125,9 @@ function showPoster(id) {
   const author = document.querySelector('#detail-author');
   author.textContent = poster.metadata.author || '';
   author.hidden = !poster.metadata.author;
+  const director = document.querySelector('#detail-director');
+  director.textContent = poster.metadata.director ? `Mise en scène de ${poster.metadata.director}` : '';
+  director.hidden = !poster.metadata.director;
   const year = document.querySelector('#detail-year');
   year.textContent = poster.metadata.premiere_year ? `Création scénique · ${poster.metadata.premiere_year}` : '';
   year.hidden = !poster.metadata.premiere_year;

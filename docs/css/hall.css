@@ -236,7 +236,8 @@
   overflow-wrap: break-word;
 }
 
-#hall-author {
+#hall-author,
+#hall-director {
   margin-top: 4px;
   font-size: 13px;
   line-height: 1.35;

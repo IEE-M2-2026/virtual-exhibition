@@ -17,6 +17,7 @@ const select = document.querySelector('#hall-select');
 const readLink = document.querySelector('#hall-read');
 const title = document.querySelector('#hall-title');
 const author = document.querySelector('#hall-author');
+const director = document.querySelector('#hall-director');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const keys = new Set();
 const garageMeshes = [];
@@ -277,6 +278,7 @@ function goToPoster(index, updateHash = true) {
     select.value = '';
     title.textContent = 'Le garage';
     author.hidden = true;
+    director.hidden = true;
     readLink.hidden = true;
     document.querySelector('#hall-position').textContent = `${panels.length} affiches`;
     upgradePoster(-1);
@@ -289,6 +291,8 @@ function goToPoster(index, updateHash = true) {
     title.textContent = panel.poster.metadata.title || 'Affiche sans titre';
     author.textContent = panel.poster.metadata.author || '';
     author.hidden = !panel.poster.metadata.author;
+    director.textContent = panel.poster.metadata.director ? `Mise en scène de ${panel.poster.metadata.director}` : '';
+    director.hidden = !panel.poster.metadata.director;
     readLink.href = `./index.html#poster=${encodeURIComponent(panel.poster.id)}`;
     readLink.hidden = false;
     document.querySelector('#hall-position').textContent = `${tourOrder.indexOf(index) + 1} / ${panels.length}`;
